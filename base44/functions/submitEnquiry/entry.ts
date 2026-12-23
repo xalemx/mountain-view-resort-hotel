@@ -52,9 +52,19 @@ function parseAges(value: unknown) {
 // The sender's address, hashed one way before it is stored: it exists only to
 // cap how many enquiries one connection may send, and the address itself is
 // never written down or returned.
+//
+// Only an address the platform itself saw is used. A proxy appends to the end
+// of x-forwarded-for, so the last entry is the one the caller could not choose,
+// and cf-connecting-ip is set at the edge rather than by the caller. The first
+// entry is whatever the caller typed, so it is never trusted: keying the cap on
+// it would let a script look like a new sender on every request.
 async function senderKey(req: Request) {
-  const raw = req.headers.get('x-forwarded-for') || req.headers.get('cf-connecting-ip') || '';
-  const ip = raw.split(',')[0].trim();
+  const edgeAddress = (req.headers.get('cf-connecting-ip') || '').trim();
+  const chain = (req.headers.get('x-forwarded-for') || '')
+    .split(',')
+    .map((part) => part.trim())
+    .filter(Boolean);
+  const ip = edgeAddress || chain[chain.length - 1] || '';
   if (!ip) return '';
   const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(ip));
   return Array.from(new Uint8Array(digest))
