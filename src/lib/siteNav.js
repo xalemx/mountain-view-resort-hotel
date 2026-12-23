@@ -2,6 +2,7 @@ import { useLocation } from "react-router-dom";
 import { useLanguage } from "@/lib/LanguageContext";
 import { localePath, splitLanguage } from "@/lib/localePaths";
 import { MENU_PATH } from "@/lib/menu";
+import { MINI_ZOO_PATH } from "@/lib/miniZoo";
 
 /**
  * Keeps the one-page anchor links working from the standalone pages, and keeps
@@ -25,6 +26,7 @@ export function useAnchorHref() {
 export const NAV_LINKS = [
   { key: "properties", hash: "#stays" },
   { key: "restaurant", path: MENU_PATH },
+  { key: "minizoo", path: MINI_ZOO_PATH },
   { key: "guide", path: "/guide" },
   { key: "contact", path: "/contact" },
 ];

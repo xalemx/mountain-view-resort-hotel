@@ -6,6 +6,8 @@
 // /guide the English one. Only facts that src/lib/propertyFacts.js records as
 // confirmed or externally sourced are used here.
 
+import { MINI_ZOO_PHOTOS } from "@/lib/miniZoo";
+
 const FILES = "https://media.base44.com/images/public/6add6db1a4366797590573f0/";
 
 // The same crop the platform uses for shared images: 1200 by 630.
@@ -28,6 +30,7 @@ export const SEO_IMAGES = {
   terms: social("bdc367c1b_mountain-view-valley.jpg"),
   resort: social("8bda5b916_mountain-view-resort-room.jpg"),
   restaurant: social("8bda5b916_mountain-view-resort-room.jpg"),
+  minizoo: MINI_ZOO_PHOTOS[1].src,
   hotel: social("4bbcd5227_Screenshot_25-10-2026_34857_wwwgooglecouk.jpeg"),
 };
 
@@ -72,6 +75,11 @@ export const SEO_COPY = {
       title: "Restaurant menu · Mountain View Resort, Vusanje",
       description:
         "The restaurant at Mountain View Resort in Vusanje: traditional dishes, grilled specialities, pizzas, breakfasts and drinks, with a price for every dish. Breakfast is €5.00 per serving, charged separately from accommodation.",
+    },
+    minizoo: {
+      title: "The mini zoo · kangaroos, alpacas, deer and more · Mountain View Resort",
+      description:
+        "Kangaroos, alpacas, deer, donkeys, sheep, goats, horses, a pony, ducks, a peacock and wild pigeons live on the resort grounds at Mountain View Resort in Vusanje. No booking is needed to visit them.",
     },
     hotel: {
       title: "Hotel Mountain View · Gusinje town centre",
@@ -121,6 +129,11 @@ export const SEO_COPY = {
       description:
         "Restoran u resortu Mountain View u Vusanju: tradicionalna jela, jela sa žara, pice, doručak i pića, sa cijenom za svako jelo. Doručak je €5.00 po porciji i plaća se odvojeno od smještaja.",
     },
+    minizoo: {
+      title: "Mini zoo · kenguri, alpake, jeleni i druge životinje · Mountain View Resort",
+      description:
+        "Kenguri, alpake, jeleni, magarci, ovce, koze, konji, poni, patke, paun i divlji golubovi žive na imanju resorta Mountain View u Vusanju. Za posjetu nije potrebna rezervacija.",
+    },
     hotel: {
       title: "Hotel Mountain View · Centar Gusinja",
       description:
@@ -169,6 +182,11 @@ export const SEO_COPY = {
       description:
         "Ресторан курорта Mountain View в Вусане: традиционные блюда, блюда на гриле, пицца, завтраки и напитки, с ценой для каждого блюда. Завтрак — €5.00 за порцию, оплачивается отдельно от проживания.",
     },
+    minizoo: {
+      title: "Мини-зоопарк · кенгуру, альпаки, олени и другие животные · Mountain View Resort",
+      description:
+        "Кенгуру, альпаки, олени, ослы, овцы, козы, лошади, пони, утки, павлин и дикие голуби живут на территории Mountain View Resort в Вусане. Для посещения бронирование не нужно.",
+    },
     hotel: {
       title: "Отель Mountain View · Центр Гусине",
       description:
@@ -216,6 +234,11 @@ export const SEO_COPY = {
       title: "Menuja e restorantit · Mountain View Resort, Vusanje",
       description:
         "Restoranti i resortit Mountain View në Vusanje: pjata tradicionale, specialitete në zgarë, pica, mëngjese dhe pije, me çmim për çdo pjatë. Mëngjesi është €5.00 për porcion dhe paguhet veçmas nga qëndrimi.",
+    },
+    minizoo: {
+      title: "Mini zoo · kangurë, alpaka, drerë dhe kafshë të tjera · Mountain View Resort",
+      description:
+        "Kangurë, alpaka, drerë, gomarë, dele, dhi, kuaj, një poni, rosa, një pallua dhe pëllumba të egër jetojnë në hapësirën e Mountain View Resort në Vusanje. Nuk nevojitet rezervim për t'i vizituar.",
     },
     hotel: {
       title: "Hotel Mountain View · Qendra e Gusinjës",

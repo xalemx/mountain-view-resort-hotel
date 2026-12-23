@@ -10,6 +10,42 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mountainviewresort.me/"/>
   </url>
   <url>
+    <loc>https://mountainviewresort.me/mini-zoo</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mountainviewresort.me/mini-zoo"/>
+    <xhtml:link rel="alternate" hreflang="cnr" href="https://mountainviewresort.me/me/mini-zoo"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mountainviewresort.me/ru/mini-zoo"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://mountainviewresort.me/sq/mini-zoo"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mountainviewresort.me/mini-zoo"/>
+  </url>
+  <url>
+    <loc>https://mountainviewresort.me/me/mini-zoo</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mountainviewresort.me/mini-zoo"/>
+    <xhtml:link rel="alternate" hreflang="cnr" href="https://mountainviewresort.me/me/mini-zoo"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mountainviewresort.me/ru/mini-zoo"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://mountainviewresort.me/sq/mini-zoo"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mountainviewresort.me/mini-zoo"/>
+  </url>
+  <url>
+    <loc>https://mountainviewresort.me/ru/mini-zoo</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mountainviewresort.me/mini-zoo"/>
+    <xhtml:link rel="alternate" hreflang="cnr" href="https://mountainviewresort.me/me/mini-zoo"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mountainviewresort.me/ru/mini-zoo"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://mountainviewresort.me/sq/mini-zoo"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mountainviewresort.me/mini-zoo"/>
+  </url>
+  <url>
+    <loc>https://mountainviewresort.me/sq/mini-zoo</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mountainviewresort.me/mini-zoo"/>
+    <xhtml:link rel="alternate" hreflang="cnr" href="https://mountainviewresort.me/me/mini-zoo"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://mountainviewresort.me/ru/mini-zoo"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://mountainviewresort.me/sq/mini-zoo"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mountainviewresort.me/mini-zoo"/>
+  </url>
+  <url>
     <loc>https://mountainviewresort.me/me</loc>
     <lastmod>2026-10-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://mountainviewresort.me/"/>

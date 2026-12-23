@@ -25,6 +25,7 @@ const Property = lazy(() => import('@/pages/Property'));
 const RestaurantMenu = lazy(() => import('@/pages/RestaurantMenu'));
 const About = lazy(() => import('@/pages/About'));
 const Contact = lazy(() => import('@/pages/Contact'));
+const MiniZoo = lazy(() => import('@/pages/MiniZoo'));
 const Guide = lazy(() => import('@/pages/Guide'));
 const GuidePlace = lazy(() => import('@/pages/GuidePlace'));
 const GuideItinerary = lazy(() => import('@/pages/GuideItinerary'));
@@ -66,6 +67,7 @@ const AuthenticatedApp = () => {
       <Route path="/" element={<Home />} />
       <Route path="/about" element={<About />} />
       <Route path="/contact" element={<Contact />} />
+      <Route path="/mini-zoo" element={<MiniZoo />} />
       <Route path="/guide" element={<Guide />} />
       <Route path="/guide/three-days-in-gusinje" element={<GuideItinerary />} />
       <Route path="/guide/:slug" element={<GuidePlace />} />
@@ -79,6 +81,7 @@ const AuthenticatedApp = () => {
         <Route index element={<Home />} />
         <Route path="about" element={<About />} />
         <Route path="contact" element={<Contact />} />
+        <Route path="mini-zoo" element={<MiniZoo />} />
         <Route path="guide" element={<Guide />} />
         <Route path="guide/three-days-in-gusinje" element={<GuideItinerary />} />
         <Route path="guide/:slug" element={<GuidePlace />} />

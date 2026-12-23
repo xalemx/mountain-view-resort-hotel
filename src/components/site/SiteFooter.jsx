@@ -4,6 +4,7 @@ import { useLanguage } from "@/lib/LanguageContext";
 import { useLocaleNav } from "@/lib/useLocaleNav";
 import PropertyContacts from "@/components/site/PropertyContacts";
 import SocialIcon from "@/components/site/SocialIcon";
+import { MINI_ZOO_PATH } from "@/lib/miniZoo";
 import { BRAND, LANDSCAPE_PHOTO_CREDIT, PROPERTIES, SOCIAL_LINKS } from "@/lib/siteContent";
 
 export default function SiteFooter() {
@@ -47,6 +48,9 @@ export default function SiteFooter() {
                 {property.name}
               </Link>
             ))}
+            <Link to={to(MINI_ZOO_PATH)} className="transition hover:text-primary-foreground">
+              {t.nav.minizoo}
+            </Link>
             <Link to={to("/guide")} className="transition hover:text-primary-foreground">
               {t.footer.guide}
             </Link>

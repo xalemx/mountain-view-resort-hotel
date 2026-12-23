@@ -6,6 +6,7 @@ import { useAnchorHref } from "@/lib/siteNav";
 import { useOfferRequest } from "@/lib/OfferRequestContext";
 import { useLocaleNav } from "@/lib/useLocaleNav";
 import { MENU_PATH } from "@/lib/menu";
+import { MINI_ZOO_PATH } from "@/lib/miniZoo";
 import { PROPERTIES } from "@/lib/siteContent";
 
 const ITEM_CLASS =
@@ -41,6 +42,7 @@ export default function MobileNavMenu() {
     { key: "properties", label: t.nav.properties, anchor: "#stays" },
     ...PROPERTIES.map((property) => ({ key: property.id, label: property.name, to: property.path })),
     { key: "restaurant", label: t.menu.restaurant, to: MENU_PATH },
+    { key: "minizoo", label: t.nav.minizoo, to: MINI_ZOO_PATH },
     { key: "guide", label: t.nav.guide, to: "/guide" },
     { key: "about", label: t.menu.about, to: "/about" },
     { key: "contact", label: t.nav.contact, to: "/contact" },

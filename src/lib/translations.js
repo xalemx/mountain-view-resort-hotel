@@ -19,6 +19,7 @@ export const TRANSLATIONS = {
     nav: {
       properties: "Our properties",
       restaurant: "Restaurant",
+      minizoo: "Mini zoo",
       guide: "Local guide",
       contact: "Contact",
       offer: "Request an offer",
@@ -349,6 +350,7 @@ export const TRANSLATIONS = {
     nav: {
       properties: "Naši objekti",
       restaurant: "Restoran",
+      minizoo: "Mini zoo",
       guide: "Lokalni vodič",
       contact: "Kontakt",
       offer: "Zatražite ponudu",
@@ -679,6 +681,7 @@ export const TRANSLATIONS = {
     nav: {
       properties: "Наши дома",
       restaurant: "Ресторан",
+      minizoo: "Мини-зоопарк",
       guide: "Местный гид",
       contact: "Контакты",
       offer: "Запросить предложение",
@@ -1009,6 +1012,7 @@ export const TRANSLATIONS = {
     nav: {
       properties: "Shtëpitë tona",
       restaurant: "Restoranti",
+      minizoo: "Mini zoo",
       guide: "Udhërrëfyesi lokal",
       contact: "Kontakt",
       offer: "Kërkoni një ofertë",
