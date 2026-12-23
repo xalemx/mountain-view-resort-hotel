@@ -33,6 +33,24 @@ export const RESTAURANT_COPY = {
     where: "The restaurant is at Mountain View Resort, in Vusanje.",
     contactNote: "The restaurant belongs to Mountain View Resort, so the resort's line is the one that reaches the family.",
     contactAction: "Message Mountain View Resort",
+    gallery: {
+      eyebrow: "The restaurant in pictures",
+      title: "From the grill to the table",
+      aside:
+        "Lamb from the spit, trout, flija and the mixed grill — the plates our guests order most, and the dining room they are served in.",
+      captions: {
+        lamb: "Lamb from the spit",
+        mixed_grill: "The mixed grill platter",
+        trout: "Grilled trout",
+        veal: "Grilled veal with vegetables",
+        grill_plate: "Grilled meat with potatoes",
+        veal_ribs: "Veal ribs with potatoes",
+        flija: "Flija, served with cheese",
+        pasta: "Penne with beef ragù",
+        pizza: "Pizza from our kitchen",
+        hall: "The dining room, set for a celebration",
+      },
+    },
   },
   me: {
     eyebrow: "Mountain View Resort · restoran",
@@ -49,6 +67,24 @@ export const RESTAURANT_COPY = {
     where: "Restoran se nalazi u resortu Mountain View, u Vusanju.",
     contactNote: "Restoran pripada resortu Mountain View, pa je resortov broj onaj koji vodi do porodice.",
     contactAction: "Pišite resortu Mountain View",
+    gallery: {
+      eyebrow: "Restoran u slikama",
+      title: "Sa žara na sto",
+      aside:
+        "Jagnjetina sa ražnja, pastrmka, flija i miješano meso — jela koja gosti najčešće naručuju i sala u kojoj se služe.",
+      captions: {
+        lamb: "Jagnjetina sa ražnja",
+        mixed_grill: "Miješano meso na plati",
+        trout: "Pastrmka sa žara",
+        veal: "Teleća pečenica sa žara sa povrćem",
+        grill_plate: "Meso sa žara sa krompirom",
+        veal_ribs: "Teleća rebra sa krompirom",
+        flija: "Flija sa sirom",
+        pasta: "Penne sa junećim raguom",
+        pizza: "Pica iz naše kuhinje",
+        hall: "Sala postavljena za proslavu",
+      },
+    },
   },
   ru: {
     eyebrow: "Mountain View Resort · ресторан",
@@ -65,6 +101,24 @@ export const RESTAURANT_COPY = {
     where: "Ресторан находится в Mountain View Resort, в Вусане.",
     contactNote: "Ресторан относится к Mountain View Resort, поэтому до семьи можно добраться по номеру курорта.",
     contactAction: "Написать в Mountain View Resort",
+    gallery: {
+      eyebrow: "Ресторан в фотографиях",
+      title: "С гриля прямо на стол",
+      aside:
+        "Ягнёнок на вертеле, форель, флия и мясное ассорти — блюда, которые гости заказывают чаще всего, и зал, где их подают.",
+      captions: {
+        lamb: "Ягнёнок на вертеле",
+        mixed_grill: "Мясное ассорти на подносе",
+        trout: "Форель на гриле",
+        veal: "Телятина на гриле с овощами",
+        grill_plate: "Мясо на гриле с картофелем",
+        veal_ribs: "Телячьи рёбрышки с картофелем",
+        flija: "Флия с сыром",
+        pasta: "Пенне с говяжьим рагу",
+        pizza: "Пицца из нашей кухни",
+        hall: "Зал, накрытый к торжеству",
+      },
+    },
   },
   sq: {
     eyebrow: "Mountain View Resort · restoranti",
@@ -81,6 +135,24 @@ export const RESTAURANT_COPY = {
     where: "Restoranti ndodhet në Mountain View Resort, në Vusanje.",
     contactNote: "Restoranti i përket Mountain View Resort, prandaj linja e resortit është ajo që të çon te familja.",
     contactAction: "Shkruani Mountain View Resort",
+    gallery: {
+      eyebrow: "Restoranti në fotografi",
+      title: "Nga skara në tavolinë",
+      aside:
+        "Qengji në hell, trofta, flija dhe mishi i përzier — pjatat që mysafirët i porosisin më shpesh dhe salla ku shërbehen.",
+      captions: {
+        lamb: "Qengji në hell",
+        mixed_grill: "Mish i përzier në tabaka",
+        trout: "Troftë në skarë",
+        veal: "Viç në skarë me perime",
+        grill_plate: "Mish në skarë me patate",
+        veal_ribs: "Brinjë viçi me patate",
+        flija: "Flija me djathë",
+        pasta: "Penne me ragu viçi",
+        pizza: "Picë nga kuzhina jonë",
+        hall: "Salla e shtruar për festë",
+      },
+    },
   },
 };
 
