@@ -28,6 +28,10 @@ const SENDER_RATE_LIMIT_MAX = 15;
 // each send their own from the same wi-fi.
 const BURST_WINDOW_MS = 10 * 60 * 1000;
 const BURST_LIMIT_MAX = 3;
+// The safety valve: the whole site, counted together. Only an attack reaches
+// this, so a busy day still gets through and a flood stops after the ceiling.
+const GLOBAL_WINDOW_MS = 60 * 60 * 1000;
+const GLOBAL_LIMIT_MAX = 40;
 
 const DATE_PATTERN = /^\d{4}-\d{2}-\d{2}$/;
 
@@ -199,6 +203,17 @@ export default async function (req: Request): Promise<Response> {
       if (recentBurst >= BURST_LIMIT_MAX) {
         return Response.json({ error: 'Too many enquiries', code: 'rate_limit' }, { status: 429 });
       }
+    }
+
+    // Every enquiry the site has taken in the last hour, whoever sent it. A
+    // flood from many different connections is stopped here rather than in any
+    // one sender's bucket, and the requests already in the inbox are kept.
+    const globalSince = new Date(Date.now() - GLOBAL_WINDOW_MS).toISOString();
+    const recentOverall = await base44.asServiceRole.entities.Enquiry.count({
+      created_date: { $gte: globalSince },
+    });
+    if (recentOverall >= GLOBAL_LIMIT_MAX) {
+      return Response.json({ error: 'Too many enquiries', code: 'rate_limit' }, { status: 429 });
     }
 
     const reference = makeReference();
