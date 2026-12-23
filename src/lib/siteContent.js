@@ -13,8 +13,19 @@ export const BRAND = {
   instagram: "https://www.instagram.com/mountain_view_resortt/",
   instagramHandle: "@mountain_view_resortt",
   threads: "https://www.threads.com/@mountain_view_resortt",
+  facebook: "https://www.facebook.com/share/1JW5zCAMCU/?mibextid=wwXIfr",
+  tiktok: "https://www.tiktok.com/@mountain_view_resort",
+  tiktokHandle: "@mountain_view_resort",
   tourism: "https://gusinje.travel/",
 };
+
+// The channels the site points at, in the order they are shown, so the social
+// section and the footer can never drift apart.
+export const SOCIAL_LINKS = [
+  { key: "instagram", name: "Instagram", href: BRAND.instagram, handle: BRAND.instagramHandle },
+  { key: "facebook", name: "Facebook", href: BRAND.facebook, handle: null },
+  { key: "tiktok", name: "TikTok", href: BRAND.tiktok, handle: BRAND.tiktokHandle },
+];
 
 // The two property pins live in src/lib/propertyFacts.js, beside the facts they
 // describe, so every map link on the site opens the same coordinates as the copy.

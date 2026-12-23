@@ -3,7 +3,8 @@ import { Link } from "react-router-dom";
 import { useLanguage } from "@/lib/LanguageContext";
 import { useLocaleNav } from "@/lib/useLocaleNav";
 import PropertyContacts from "@/components/site/PropertyContacts";
-import { BRAND, LANDSCAPE_PHOTO_CREDIT, PROPERTIES } from "@/lib/siteContent";
+import SocialIcon from "@/components/site/SocialIcon";
+import { BRAND, LANDSCAPE_PHOTO_CREDIT, PROPERTIES, SOCIAL_LINKS } from "@/lib/siteContent";
 
 export default function SiteFooter() {
   const { t, openLanguageChooser } = useLanguage();
@@ -20,6 +21,20 @@ export default function SiteFooter() {
             <p className="font-body text-[11px] uppercase tracking-[0.24em] text-primary-foreground/70">
               {t.place}
             </p>
+            <div className="flex items-center gap-2 pt-1">
+              {SOCIAL_LINKS.map((channel) => (
+                <a
+                  key={channel.key}
+                  href={channel.href}
+                  target="_blank"
+                  rel="noopener"
+                  aria-label={channel.name}
+                  className="flex h-10 w-10 items-center justify-center rounded-full border border-primary-foreground/25 text-primary-foreground/75 transition hover:border-primary-foreground hover:text-primary-foreground"
+                >
+                  <SocialIcon name={channel.key} className="h-4 w-4" />
+                </a>
+              ))}
+            </div>
           </div>
           <PropertyContacts tone="dark" className="w-full max-w-md" />
         </div>

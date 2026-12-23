@@ -1,11 +1,7 @@
 import React from "react";
 import { useLanguage } from "@/lib/LanguageContext";
-import { BRAND } from "@/lib/siteContent";
-
-const CHANNEL_LINKS = [
-  { name: "Instagram", href: BRAND.instagram },
-  { name: "Threads", href: BRAND.threads },
-];
+import { SOCIAL_LINKS } from "@/lib/siteContent";
+import SocialIcon from "@/components/site/SocialIcon";
 
 export default function SocialSection() {
   const { t } = useLanguage();
@@ -20,17 +16,20 @@ export default function SocialSection() {
         </div>
 
         <div className="grid gap-4">
-          {CHANNEL_LINKS.map((channel) => (
+          {SOCIAL_LINKS.map((channel) => (
             <a
-              key={channel.name}
+              key={channel.key}
               href={channel.href}
               target="_blank"
               rel="noopener"
               className="group flex items-center justify-between rounded-sm border border-border/70 bg-card px-5 py-5 transition hover:border-primary"
             >
-              <span className="font-heading text-lg text-primary">{channel.name}</span>
+              <span className="flex items-center gap-3">
+                <SocialIcon name={channel.key} className="h-5 w-5 text-primary" />
+                <span className="font-heading text-lg text-primary">{channel.name}</span>
+              </span>
               <span className="text-xs text-muted-foreground transition group-hover:text-primary">
-                {BRAND.instagramHandle} ↗
+                {channel.handle ? `${channel.handle} ↗` : "↗"}
               </span>
             </a>
           ))}

@@ -24,6 +24,8 @@ export default function Contact() {
     { label: t.contact.email, value: BRAND.email, href: BRAND.emailHref },
     { label: t.contact.instagram, value: BRAND.instagramHandle, href: BRAND.instagram, external: true },
     { label: t.contact.threads, value: BRAND.instagramHandle, href: BRAND.threads, external: true },
+    { label: t.contact.facebook, value: BRAND.name, href: BRAND.facebook, external: true },
+    { label: t.contact.tiktok, value: BRAND.tiktokHandle, href: BRAND.tiktok, external: true },
   ];
 
   return (
