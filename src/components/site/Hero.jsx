@@ -12,7 +12,7 @@ export default function Hero() {
   const { openOffer } = useOfferRequest();
 
   return (
-    <section className="relative isolate overflow-hidden">
+    <section className="panel-ink relative isolate overflow-hidden">
       <Image
         src={IMAGES.hero}
         alt="The Prokletije mountains above the Grebaje valley"

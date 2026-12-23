@@ -12,7 +12,7 @@ export default function PropertyHero({ property }) {
   const copy = t.stays[property.id];
 
   return (
-    <section className="relative isolate overflow-hidden">
+    <section className="panel-ink relative isolate overflow-hidden">
       <Image
         src={property.image}
         alt={property.name}
