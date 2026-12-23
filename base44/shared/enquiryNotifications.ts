@@ -6,6 +6,10 @@ import { MAX_LENGTHS, cleanEmail, cleanText } from './enquiryFields.ts';
 export const MAX_NOTIFICATION_ATTEMPTS = 3;
 export const MAX_GUEST_CONFIRMATION_ATTEMPTS = 3;
 export const NOTIFICATION_WINDOW_DAYS = 7;
+// One receipt per address a day. The address on a receipt is whatever the
+// sender typed, so it can belong to someone who never wrote to us: the request
+// still reaches the host, but a stranger cannot keep mailing that address.
+export const GUEST_RECEIPT_WINDOW_MS = 24 * 60 * 60 * 1000;
 // How long one worker may hold an enquiry before another run may take it over.
 // Longer than a function can run, so a live send is never taken away from it.
 export const SEND_LEASE_MS = 10 * 60 * 1000;
@@ -491,6 +495,22 @@ export async function sendGuestConfirmation(base44: any, enquiry: any) {
 
   if ((Number(enquiry.guest_confirmation_attempts) || 0) >= MAX_GUEST_CONFIRMATION_ATTEMPTS) {
     return { sent: false, skipped: true, reason: 'attempts_exhausted', recipient: to };
+  }
+
+  // One receipt per address a day. A sender who types someone else's address
+  // gets their request to the host, but cannot keep a stream of our branded mail
+  // arriving at that address.
+  const recentReceipts = await base44.asServiceRole.entities.Enquiry.count({
+    email: to,
+    guest_confirmation_status: 'sent',
+    guest_confirmation_at: { $gte: new Date(Date.now() - GUEST_RECEIPT_WINDOW_MS).toISOString() },
+  });
+  if (recentReceipts > 0) {
+    await base44.asServiceRole.entities.Enquiry.updateMany(
+      { id: enquiry.id, guest_confirmation_status: { $nin: ['sent', 'sending', 'skipped'] } },
+      { $set: { guest_confirmation_status: 'skipped' } }
+    );
+    return { sent: false, skipped: true, reason: 'receipt_already_sent_today', recipient: to };
   }
 
   const lease = await claimSend(base44, enquiry.id, GUEST_FIELDS, ['sent', 'sending', 'skipped']);

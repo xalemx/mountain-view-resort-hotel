@@ -23,6 +23,11 @@ const RATE_LIMIT_MAX = 5;
 // time, so one sender is also capped across the addresses it uses. Set high
 // enough that a houseful of guests on one connection still gets through.
 const SENDER_RATE_LIMIT_MAX = 15;
+// A script fills the form far faster than a person can: a short burst cap on
+// top of the hourly one stops a run of requests without touching a family who
+// each send their own from the same wi-fi.
+const BURST_WINDOW_MS = 10 * 60 * 1000;
+const BURST_LIMIT_MAX = 3;
 
 const DATE_PATTERN = /^\d{4}-\d{2}-\d{2}$/;
 
@@ -173,6 +178,15 @@ export default async function (req: Request): Promise<Response> {
         created_date: { $gte: since },
       });
       if (recentFromSender >= SENDER_RATE_LIMIT_MAX) {
+        return Response.json({ error: 'Too many enquiries', code: 'rate_limit' }, { status: 429 });
+      }
+
+      const burstSince = new Date(Date.now() - BURST_WINDOW_MS).toISOString();
+      const recentBurst = await base44.asServiceRole.entities.Enquiry.count({
+        request_sender_key: sender,
+        created_date: { $gte: burstSince },
+      });
+      if (recentBurst >= BURST_LIMIT_MAX) {
         return Response.json({ error: 'Too many enquiries', code: 'rate_limit' }, { status: 429 });
       }
     }
