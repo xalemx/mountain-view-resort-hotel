@@ -8,7 +8,6 @@ import { NAV_LINKS, useAnchorHref } from "@/lib/siteNav";
 import { useOfferRequest } from "@/lib/OfferRequestContext";
 import { useLocaleNav } from "@/lib/useLocaleNav";
 import MobileNavMenu from "@/components/site/MobileNavMenu";
-import ThemeToggle from "@/components/site/ThemeToggle";
 import MobileActionBar from "@/components/site/MobileActionBar";
 
 const NAV_CLASS = "font-body text-sm font-medium text-foreground transition hover:text-primary";
@@ -53,8 +52,6 @@ export default function SiteHeader() {
           </nav>
 
           <div className="flex flex-none items-center gap-2 md:gap-3 lg:border-l lg:border-border/60 lg:pl-6">
-            <ThemeToggle />
-
             <select
               aria-label={t.footer.chooseLanguage}
               value={language}
