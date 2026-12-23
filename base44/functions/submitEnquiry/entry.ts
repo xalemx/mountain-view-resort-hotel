@@ -227,6 +227,9 @@ export default async function (req: Request): Promise<Response> {
       enquiry_id: record.id,
     });
   } catch (error) {
-    return Response.json({ error: (error as Error).message }, { status: 500 });
+    // The caller is anonymous, so the detail stays in the app log: the response
+    // says only that it failed, and never carries internal error text.
+    console.error('submitEnquiry failed', error);
+    return Response.json({ error: 'Could not submit enquiry', code: 'submit_failed' }, { status: 500 });
   }
 }
