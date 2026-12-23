@@ -157,6 +157,10 @@
       "type": "boolean",
       "default": false,
       "description": "True once the guest's own copy of the request has been accepted for delivery, so it is only ever sent once"
+    },
+    "request_sender_key": {
+      "type": "string",
+      "description": "A one-way hash of the sender's address, never the address itself. Used only to cap how many enquiries one connection may send in an hour"
     }
   },
   "required": [

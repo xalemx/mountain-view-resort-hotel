@@ -19,6 +19,10 @@ const MAX_AGE = 17;
 const DUPLICATE_WINDOW_MS = 3 * 60 * 1000;
 const RATE_LIMIT_WINDOW_MS = 60 * 60 * 1000;
 const RATE_LIMIT_MAX = 5;
+// The per-address cap alone can be sidestepped by typing a new address each
+// time, so one sender is also capped across the addresses it uses. Set high
+// enough that a houseful of guests on one connection still gets through.
+const SENDER_RATE_LIMIT_MAX = 15;
 
 const DATE_PATTERN = /^\d{4}-\d{2}-\d{2}$/;
 
@@ -38,6 +42,20 @@ function parseAges(value: unknown) {
     .split(/[,\s;]+/)
     .filter(Boolean)
     .map((part) => Number(part));
+}
+
+// The sender's address, hashed one way before it is stored: it exists only to
+// cap how many enquiries one connection may send, and the address itself is
+// never written down or returned.
+async function senderKey(req: Request) {
+  const raw = req.headers.get('x-forwarded-for') || req.headers.get('cf-connecting-ip') || '';
+  const ip = raw.split(',')[0].trim();
+  if (!ip) return '';
+  const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(ip));
+  return Array.from(new Uint8Array(digest))
+    .slice(0, 12)
+    .map((byte) => byte.toString(16).padStart(2, '0'))
+    .join('');
 }
 
 function makeReference() {
@@ -145,6 +163,20 @@ export default async function (req: Request): Promise<Response> {
       return Response.json({ error: 'Too many enquiries', code: 'rate_limit' }, { status: 429 });
     }
 
+    // The same sender, whatever address it types: a fresh address on every
+    // request cannot turn one connection into an unlimited supply of guest
+    // copies delivered to strangers.
+    const sender = await senderKey(req);
+    if (sender) {
+      const recentFromSender = await base44.asServiceRole.entities.Enquiry.count({
+        request_sender_key: sender,
+        created_date: { $gte: since },
+      });
+      if (recentFromSender >= SENDER_RATE_LIMIT_MAX) {
+        return Response.json({ error: 'Too many enquiries', code: 'rate_limit' }, { status: 429 });
+      }
+    }
+
     const reference = makeReference();
 
     const record = await base44.asServiceRole.entities.Enquiry.create({
@@ -161,6 +193,7 @@ export default async function (req: Request): Promise<Response> {
       children,
       children_ages: childrenAges,
       notes,
+      ...(sender ? { request_sender_key: sender } : {}),
       status: 'new',
     });
 

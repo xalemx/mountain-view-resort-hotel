@@ -329,14 +329,16 @@ type GuestCopy = {
   };
 };
 
-// {reference} and {name} are filled in below. They are deliberately not the
-// template's {{ }} placeholders: one substitution pass only, never two.
+// {reference} is filled in below. It is deliberately not one of the template's
+// {{ }} placeholders: one substitution pass only, never two. Nothing the guest
+// typed is interpolated here, because this copy can be sent to an address the
+// sender does not own.
 const GUEST_COPY: Record<string, GuestCopy> = {
   en: {
     locale: 'en-GB',
     subject: 'We have your request, {reference}',
     headline: 'We have your request',
-    subhead: 'Thank you, {name}. Here is a copy of what you sent us on the website.',
+    subhead: 'Thank you. Here is a copy of what you sent us on the website.',
     footerLink: 'Open the website',
     replyLine:
       'The host will reply with availability and a proposal for your stay. This is an enquiry, not a confirmed booking.',
@@ -354,7 +356,7 @@ const GUEST_COPY: Record<string, GuestCopy> = {
     locale: 'cnr',
     subject: 'Primili smo vaš zahtjev, {reference}',
     headline: 'Primili smo vaš zahtjev',
-    subhead: 'Hvala, {name}. Ovo je kopija onoga što ste nam poslali preko sajta.',
+    subhead: 'Hvala. Ovo je kopija onoga što ste nam poslali preko sajta.',
     footerLink: 'Otvorite sajt',
     replyLine:
       'Domaćin će vam odgovoriti sa slobodnim terminima i ponudom za vaš boravak. Ovo je zahtjev, a ne potvrđena rezervacija.',
@@ -372,7 +374,7 @@ const GUEST_COPY: Record<string, GuestCopy> = {
     locale: 'ru-RU',
     subject: 'Мы получили ваш запрос, {reference}',
     headline: 'Мы получили ваш запрос',
-    subhead: 'Спасибо, {name}. Это копия того, что вы отправили нам на сайте.',
+    subhead: 'Спасибо. Это копия того, что вы отправили нам на сайте.',
     footerLink: 'Открыть сайт',
     replyLine:
       'Хозяин ответит вам со свободными датами и предложением на ваш заезд. Это запрос, а не подтверждённое бронирование.',
@@ -390,7 +392,7 @@ const GUEST_COPY: Record<string, GuestCopy> = {
     locale: 'sq-AL',
     subject: 'Kërkesa juaj u pranua, {reference}',
     headline: 'Kërkesa juaj u pranua',
-    subhead: 'Faleminderit, {name}. Kjo është një kopje e asaj që na dërguat në faqe.',
+    subhead: 'Faleminderit. Kjo është një kopje e asaj që na dërguat në faqe.',
     footerLink: 'Hapni faqen',
     replyLine:
       "Pritësi do t'ju përgjigjet me disponueshmërinë dhe një propozim për qëndrimin tuaj. Kjo është një kërkesë, jo një rezervim i konfirmuar.",
@@ -425,9 +427,11 @@ function formatGuestDate(value: unknown, locale: string) {
 export function buildGuestConfirmationVariables(enquiry: any) {
   const copy = guestCopy(enquiry?.language);
   const reference = cleanText(enquiry?.reference, 20);
-  const guestName = cleanText(enquiry?.guest_name, MAX_LENGTHS.name);
-  const firstName = guestName.split(' ')[0] || 'guest';
 
+  // Nothing the guest typed goes into the copy. The address on this receipt is
+  // whatever the sender entered, so it can reach someone who never wrote to us:
+  // the mail carries only the reference and the dates the server recorded, and
+  // no words a sender chose.
   const propertyKey = typeof enquiry?.property === 'string' ? enquiry.property : '';
   const property =
     propertyKey === 'either' ? copy.eitherProperty : PROPERTY_LABELS[propertyKey] || copy.eitherProperty;
@@ -441,7 +445,7 @@ export function buildGuestConfirmationVariables(enquiry: any) {
     subject: copy.subject.replace('{reference}', reference),
     preview: [reference, arrival, departure].filter(Boolean).join(' · '),
     headline: copy.headline,
-    subhead: copy.subhead.replace('{name}', firstName),
+    subhead: copy.subhead,
     label_reference: copy.labels.reference,
     label_property: copy.labels.property,
     label_arrival: copy.labels.arrival,
