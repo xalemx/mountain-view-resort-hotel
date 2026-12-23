@@ -22,6 +22,7 @@ export const TRANSLATIONS = {
       guide: "Local guide",
       contact: "Contact",
       offer: "Request an offer",
+      theme: "Light or dark appearance",
     },
     menu: {
       label: "Menu",
@@ -352,6 +353,7 @@ export const TRANSLATIONS = {
       guide: "Lokalni vodič",
       contact: "Kontakt",
       offer: "Zatražite ponudu",
+      theme: "Svijetli ili tamni izgled",
     },
     menu: {
       label: "Meni",
@@ -682,6 +684,7 @@ export const TRANSLATIONS = {
       guide: "Местный гид",
       contact: "Контакты",
       offer: "Запросить предложение",
+      theme: "Светлое или тёмное оформление",
     },
     menu: {
       label: "Меню",
@@ -1012,6 +1015,7 @@ export const TRANSLATIONS = {
       guide: "Udhërrëfyesi lokal",
       contact: "Kontakt",
       offer: "Kërkoni një ofertë",
+      theme: "Pamje e ndritshme ose e errët",
     },
     menu: {
       label: "Menyja",
