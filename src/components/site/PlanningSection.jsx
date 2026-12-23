@@ -7,7 +7,7 @@ export default function PlanningSection() {
   const { t } = useLanguage();
 
   return (
-    <section id="plan" className="panel-ink bg-primary py-20 text-primary-foreground md:py-28">
+    <section id="plan" className="bg-primary py-20 text-primary-foreground md:py-28">
       <div className="section grid gap-12 lg:grid-cols-[1fr_1.1fr] lg:gap-20">
         <div>
           <SectionHeading tone="dark" eyebrow={t.plan.eyebrow} title={t.plan.title} />

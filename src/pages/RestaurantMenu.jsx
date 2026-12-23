@@ -25,7 +25,7 @@ export default function RestaurantMenu() {
       <SiteHeader />
 
       <main>
-        <section className="panel-ink bg-primary py-16 text-primary-foreground md:py-24">
+        <section className="bg-primary py-16 text-primary-foreground md:py-24">
           <div className="section">
             <p className="eyebrow text-primary-foreground/60">{copy.eyebrow}</p>
             <h1 className="mt-5 max-w-3xl font-display text-[2.4rem] leading-[1.04] md:text-[3.6rem]">

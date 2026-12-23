@@ -47,7 +47,7 @@ export default function WelcomeGate() {
 
   if (isFirstVisit) {
     return (
-      <section aria-label={t.footer.chooseLanguage} className="panel-ink border-b border-border/60 bg-primary text-primary-foreground">
+      <section aria-label={t.footer.chooseLanguage} className="border-b border-border/60 bg-primary text-primary-foreground">
         <div className="section flex flex-col gap-4 py-5 md:flex-row md:items-center md:justify-between">
           <div>
             <p className="eyebrow text-primary-foreground/60">Gusinje · Crna Gora / Montenegro</p>
@@ -63,7 +63,7 @@ export default function WelcomeGate() {
   }
 
   return (
-    <div className="panel-ink fixed inset-0 z-50 flex items-center justify-center overflow-y-auto bg-primary px-6 py-12">
+    <div className="fixed inset-0 z-50 flex items-center justify-center overflow-y-auto bg-primary px-6 py-12">
       <Image src={IMAGES.hero} alt="" className="absolute inset-0 h-full w-full opacity-70" />
       <div className="absolute inset-0 bg-primary/75" />
 

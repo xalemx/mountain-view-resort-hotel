@@ -11,7 +11,7 @@ export default function SiteFooter() {
   const { to } = useLocaleNav();
 
   return (
-    <footer className="panel-ink bg-primary text-primary-foreground">
+    <footer className="bg-primary text-primary-foreground">
       <div className="section py-12">
         <div className="flex flex-wrap items-start justify-between gap-8 border-b border-primary-foreground/15 pb-8">
           <div className="space-y-2">

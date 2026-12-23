@@ -54,7 +54,7 @@ export default function GalleryLightbox({ label, photos, captions, credit, index
       role="dialog"
       aria-modal="true"
       aria-label={label}
-      className="panel-ink fixed inset-0 z-50 flex flex-col bg-primary/95 backdrop-blur-sm"
+      className="fixed inset-0 z-50 flex flex-col bg-primary/95 backdrop-blur-sm"
     >
       <div className="flex items-center justify-between gap-4 px-4 py-3">
         <span className="font-body text-[11px] uppercase tracking-[0.24em] text-primary-foreground/70">

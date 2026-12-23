@@ -56,10 +56,10 @@ export default function PhotoGallery({ label, photos, captions, credit }) {
         className="relative overflow-hidden rounded-sm border border-border/70"
       >
         <Image src={active.src} alt={caption || label} quality={85} className="h-[280px] w-full md:h-[540px]" />
-        <div className="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-primary/85 to-transparent dark:from-black/85" />
+        <div className="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-primary/85 to-transparent" />
 
         {caption ? (
-          <p className="absolute bottom-5 left-5 max-w-[65%] font-heading text-lg text-primary-foreground dark:text-white md:text-2xl">
+          <p className="absolute bottom-5 left-5 max-w-[65%] font-heading text-lg text-primary-foreground md:text-2xl">
             {caption}
           </p>
         ) : null}

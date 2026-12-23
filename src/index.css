@@ -156,25 +156,6 @@
   .mobile-action-bar {
     padding-bottom: env(safe-area-inset-bottom, 0px);
   }
-
-  /* A band that is deep green in the light site becomes the raised dark tone in
-     the dark one. Everything written on it — headings, rules, buttons — reads
-     from the same two variables, so the whole band follows in one step. */
-  .dark .panel-ink {
-    --primary: var(--card);
-    --primary-foreground: var(--foreground);
-  }
-
-  /* The cream button is the one call to action that stays cream in the dark
-     site: a dark green pill on a near-black page would read as disabled. */
-  .dark .btn-cream {
-    background-color: hsl(43 34% 92%);
-    color: hsl(157 33% 14%);
-  }
-
-  .dark .btn-cream:hover {
-    background-color: hsl(43 34% 86%);
-  }
 }
 
 /* The fixed mobile action bar sits over the page: reserve room for it. */
