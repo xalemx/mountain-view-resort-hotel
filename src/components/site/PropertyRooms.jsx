@@ -6,13 +6,15 @@ import { useLanguage } from "@/lib/LanguageContext";
 import { useOfferRequest } from "@/lib/OfferRequestContext";
 import { galleryFor } from "@/lib/galleryPhotos";
 import { ROOM_FEATURES, ROOM_FEATURES_LABEL, ROOM_TYPES } from "@/lib/roomTypes";
+import { roomPhotosFor } from "@/lib/roomPhotos";
 
 // The accommodation, shown with the photographs we actually have.
 //
-// At the resort the types are listed by name, beds and size, and one of our own
-// photographs of the bungalows stands beside them: no photograph of each type on
-// its own exists, so none is presented as one. The hotel's rooms are shown with
-// the photographs taken in them, each under the description it was saved with.
+// At the resort the types are listed by name, beds and size, each with the
+// photographs the family took of that bungalow where they exist — a type with no
+// photographs of its own shows none, rather than a picture of another. The
+// hotel's rooms are shown with the photographs taken in them, each under the
+// description it was saved with.
 export default function PropertyRooms({ property }) {
   const { t, language } = useLanguage();
   const { openOffer } = useOfferRequest();
@@ -38,7 +40,7 @@ export default function PropertyRooms({ property }) {
           <>
             <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {types.map((room) => (
-                <RoomTypeCard key={room.id} room={room} />
+                <RoomTypeCard key={room.id} room={room} photos={roomPhotosFor(property.id, room.id)} />
               ))}
             </div>
 
