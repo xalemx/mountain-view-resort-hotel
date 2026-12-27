@@ -32,8 +32,23 @@ const FAMILY_BUNGALOW = [
   { key: "family_door", src: `${FILES}0bfb4c1c7b70486cb95bd6489fc19709_3204318a2b69e78c0a1263bcfff8e1ec_WhatsAppImage2026-12-27at1946491.jpeg` },
 ];
 
+// The standard bungalow: its own door from the path, the double bed, the space
+// under the stairs and the beds in the roof.
+const STANDARD_BUNGALOW = [
+  { key: "standard_outside", src: `${FILES}85fbb261081147e9f84b8cf29506827f_ebafd8d93a8036eb87f81eeee0ed65f8_WhatsAppImage2026-12-27at195641.jpeg` },
+  { key: "standard_bed", src: `${FILES}7260d32e186da22f9c7c0ff960903bb9_8a464296cf21404c1b2527d0f38dbc0f_WhatsAppImage2026-12-27at1956411.jpeg` },
+  { key: "standard_room", src: `${FILES}178afa20972a9e01046145fb245c35c6_3b726cec929e3101d0625dc251bd8d4d_WhatsAppImage2026-12-27at1956413.jpeg` },
+  { key: "standard_under_stairs", src: `${FILES}5b32c42b089187cafc7050f826f3218c_c1b6eae3b7fb2e8a869e65d15d0a9f37_WhatsAppImage2026-12-27at1956412.jpeg` },
+  { key: "standard_upstairs", src: `${FILES}7ea6e05aa34e6add7f060b553f4a8949_38429c7238b68ad42605ce07c5a0b7b5_WhatsAppImage2026-12-27at1956414.jpeg` },
+  { key: "standard_attic", src: `${FILES}cb1e7a1a46cc1f681aa2adb4597b02d0_c71c7dc376ea4ebf5582e03e72a229fe_WhatsAppImage2026-12-27at1956415.jpeg` },
+];
+
 export const ROOM_PHOTOS = {
-  resort: { bungalow: SIX_BED_BUNGALOW, family: FAMILY_BUNGALOW },
+  resort: {
+    bungalow: SIX_BED_BUNGALOW,
+    family: FAMILY_BUNGALOW,
+    standard: STANDARD_BUNGALOW,
+  },
 };
 
 export function roomPhotosFor(propertyId, roomId) {
