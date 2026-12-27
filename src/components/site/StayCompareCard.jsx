@@ -18,7 +18,7 @@ export default function StayCompareCard({ house, copy, viewProperty, viewPrices,
         src={house.compareImage || house.image}
         alt={house.name}
         loading="lazy"
-        className="h-48 w-full"
+        className="h-56 w-full object-cover object-center"
       />
 
       <div className="p-5">

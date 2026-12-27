@@ -52,7 +52,11 @@ export default function StaysSection() {
                 </th>
                 {houses.map((house) => (
                   <th key={house.id} scope="col" className="w-[39%] px-6 py-5 text-left align-bottom">
-                    <Image src={house.compareImage || house.image} alt={house.name} className="h-32 w-full" />
+                    <Image
+                      src={house.compareImage || house.image}
+                      alt={house.name}
+                      className="h-52 w-full object-cover object-center md:h-60"
+                    />
                     <span className="mt-4 block font-heading text-2xl text-primary">{house.name}</span>
                   </th>
                 ))}
