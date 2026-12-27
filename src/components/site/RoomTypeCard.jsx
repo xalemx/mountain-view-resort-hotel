@@ -38,19 +38,19 @@ export default function RoomTypeCard({ room, photos = [] }) {
   const active = total ? photos[Math.min(index, total - 1)] : null;
 
   return (
-    <article className="flex h-full flex-col overflow-hidden rounded-sm border border-border/70 bg-card">
+    <article className="flex h-full flex-col overflow-hidden rounded-sm border border-border/70 bg-card md:flex-row">
       {active ? (
         <div
           {...swipe}
           onMouseEnter={() => setIsHovered(true)}
           onMouseLeave={() => setIsHovered(false)}
-          className="relative"
+          className="relative md:w-1/2 md:self-stretch lg:w-[55%]"
         >
           <Image
             src={active.src}
             alt={room.name}
             loading="lazy"
-            className="h-48 w-full object-cover object-center"
+            className="h-64 w-full object-cover object-center md:h-full md:min-h-[280px]"
           />
 
           {total > 1 ? (
@@ -88,10 +88,10 @@ export default function RoomTypeCard({ room, photos = [] }) {
         </div>
       ) : null}
 
-      <div className="flex flex-1 flex-col p-6">
-        <h3 className="font-heading text-lg text-foreground">{room.name}</h3>
-        <p className="mt-3 text-sm text-foreground">{room.beds}</p>
-        <p className="mt-1 text-xs text-muted-foreground">{room.size}</p>
+      <div className="flex flex-1 flex-col justify-center p-6 md:p-8">
+        <h3 className="font-heading text-xl text-foreground md:text-2xl">{room.name}</h3>
+        <p className="mt-3 text-sm text-foreground md:text-base">{room.beds}</p>
+        <p className="mt-1 text-xs text-muted-foreground md:text-sm">{room.size}</p>
       </div>
 
       {isOpen ? (
