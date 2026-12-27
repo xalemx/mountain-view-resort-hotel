@@ -196,19 +196,19 @@ export const SEO_COPY = {
 
   sq: {
     home: {
-      title: "Mountain View Resort & Hotel · Vusanje dhe Gusinje, Mali i Zi",
+      title: "Mountain View Resort & Hotel · Vuthaj dhe Guci, Mali i Zi",
       description:
-        "Dy shtëpi për qëndrim në zonën e Gusinjës, Mali i Zi: Mountain View Resort në Vusanje dhe Hotel Mountain View në qendër, në këmbët e Prokletijeve.",
+        "Dy shtëpi për qëndrim në zonën e Gucisë, Mali i Zi: Mountain View Resort në Vuthaj dhe Hotel Mountain View në qendër, në këmbët e Prokletijeve.",
     },
     about: {
-      title: "Rreth nesh · Dy shtëpi në zonën e Gusinjës",
+      title: "Rreth nesh · Dy shtëpi në zonën e Gucisë",
       description:
-        "Një resort familjar me bungalove në Vusanje dhe një hotel i vogël në Gusinje, midis luginës së Grebajës dhe majave të Prokletijeve. Mëngjesi nuk përfshihet në çmimin e qëndrimit.",
+        "Një resort familjar me bungalove në Vuthaj dhe një hotel i vogël në Guci, midis luginës së Grebajës dhe majave të Prokletijeve. Mëngjesi nuk përfshihet në çmimin e qëndrimit.",
     },
     guide: {
       title: "Udhërrëfyesi i zonës · Ecje, liqene dhe pamje",
       description:
-        "Udhërrëfyesi ynë për Prokletijet: ecje të lehta, hiking, ditë me fëmijë, liqene dhe pamje rreth Gusinjes e Vusanjes, me distancën, kohën e udhëtimit dhe sezonin më të mirë për çdo vend.",
+        "Udhërrëfyesi ynë për Prokletijet: ecje të lehta, hiking, ditë me fëmijë, liqene dhe pamje rreth Gucisë e Vuthajt, me distancën, kohën e udhëtimit dhe sezonin më të mirë për çdo vend.",
     },
     contact: {
       title: "Kontakt dhe kërkesë për qëndrim · Mountain View",
@@ -226,24 +226,24 @@ export const SEO_COPY = {
         "Kërkesa merr përgjigje brenda 24 orëve, qëndrimi konfirmohet me mesazh, pa tarifë rezervimi, mëngjesi nuk përfshihet në çmimin e qëndrimit dhe pagesa në mbërritje në objekt.",
     },
     resort: {
-      title: "Mountain View Resort · Vusanje, Gusinje, Mali i Zi",
+      title: "Mountain View Resort · Vuthaj, Guci, Mali i Zi",
       description:
-        "Një resort familjar me bungalove në rrugën e Vusanjes në Vusanje, në zonën e Gusinjës: parkim privat falas, një restorant për mëngjes, drekë dhe darkë, nën majat e Prokletijeve.",
+        "Një resort familjar me bungalove në rrugën Vusanjska në Vuthaj, në zonën e Gucisë: parkim privat falas, një restorant për mëngjes, drekë dhe darkë, nën majat e Prokletijeve.",
     },
     restaurant: {
-      title: "Menuja e restorantit · Mountain View Resort, Vusanje",
+      title: "Menuja e restorantit · Mountain View Resort, Vuthaj",
       description:
-        "Restoranti i resortit Mountain View në Vusanje: pjata tradicionale, specialitete në zgarë, pica, mëngjese dhe pije, me çmim për çdo pjatë. Mëngjesi është €5.00 për porcion dhe paguhet veçmas nga qëndrimi.",
+        "Restoranti i resortit Mountain View në Vuthaj: pjata tradicionale, specialitete në zgarë, pica, mëngjese dhe pije, me çmim për çdo pjatë. Mëngjesi është €5.00 për porcion dhe paguhet veçmas nga qëndrimi.",
     },
     minizoo: {
       title: "Mini zoo · kangurë, alpaka, drerë dhe kafshë të tjera · Mountain View Resort",
       description:
-        "Kangurë, alpaka, drerë, gomarë, dele, dhi, kuaj, një poni, rosa, një pallua dhe pëllumba të egër jetojnë në hapësirën e Mountain View Resort në Vusanje. Nuk nevojitet rezervim për t'i vizituar.",
+        "Kangurë, alpaka, drerë, gomarë, dele, dhi, kuaj, një poni, rosa, një pallua dhe pëllumba të egër jetojnë në hapësirën e Mountain View Resort në Vuthaj. Nuk nevojitet rezervim për t'i vizituar.",
     },
     hotel: {
-      title: "Hotel Mountain View · Qendra e Gusinjës",
+      title: "Hotel Mountain View · Qendra e Gucisë",
       description:
-        "Një hotel i vogël në qendër të Gusinjës: çmimet për natë për numrin e mysafirëve të shënuar, mëngjesi nuk përfshihet dhe pagesa në mbërritje në objekt.",
+        "Një hotel i vogël në qendër të Gucisë: çmimet për natë për numrin e mysafirëve të shënuar, mëngjesi nuk përfshihet dhe pagesa në mbërritje në objekt.",
     },
   },
 };

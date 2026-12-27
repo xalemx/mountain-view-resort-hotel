@@ -222,8 +222,8 @@ export const PRICING_COPY = {
 
   sq: {
     eyebrow: "Çmimet e qëndrimit",
-    resort: { title: "Çmimet e bungalove", aside: "Bungalot e resortit Mountain View, në Vusanje." },
-    inn: { title: "Çmimet e dhomave", aside: "Dhomat e hotelit Mountain View, në qendër të Gusinjës." },
+    resort: { title: "Çmimet e bungalove", aside: "Bungalot e resortit Mountain View, në Vuthaj." },
+    inn: { title: "Çmimet e dhomave", aside: "Dhomat e hotelit Mountain View, në qendër të Gucisë." },
     seasonLabel: "Stina",
     season: { winter: "Dimër", summer: "Verë" },
     table: {

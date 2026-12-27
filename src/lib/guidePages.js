@@ -461,10 +461,10 @@ export const GUIDE_PAGE_COPY = {
       imageAlt: "Lugina e Grebajës në Prokletije, me maja gëlqerore mbi fundin e gjelbër të luginës",
       title: "Guida e luginës së Grebajës – ecje, hiking dhe si të arrish",
       description:
-        "Shënimet tona për luginën e Grebajës pranë Vusanjes: si është fundi i luginës për ecje, për cilat maja çojnë shtigjet, si është rruga dhe çfarë të kontrollosh përpara nisjes.",
+        "Shënimet tona për luginën e Grebajës pranë Vuthajt: si është fundi i luginës për ecje, për cilat maja çojnë shtigjet, si është rruga dhe çfarë të kontrollosh përpara nisjes.",
       lead: "Lugina për të cilën vijnë shumica e mysafirëve: fund i gjelbër, mure gëlqerore nga të dyja anët dhe një rrugë që mbaron aty ku fillon ecja.",
       intro: [
-        "Grebaja shtrihet në jug nga Vusanja drejt kufirit me Shqipërinë, dhe për shkak të saj shumë njerëz ndalen në këtë cep të Malit të Zi. Fundi është livadh e pemishte, i punuar ende nga familje që nxjerrin bagëti në verë, dhe anët janë gëlqerori gri i Karanfilit — majat që shihen nga të dyja shtëpitë tona në ditë të kthjellët.",
+        "Grebaja shtrihet në jug nga Vuthaj drejt kufirit me Shqipërinë, dhe për shkak të saj shumë njerëz ndalen në këtë cep të Malit të Zi. Fundi është livadh e pemishte, i punuar ende nga familje që nxjerrin bagëti në verë, dhe anët janë gëlqerori gri i Karanfilit — majat që shihen nga të dyja shtëpitë tona në ditë të kthjellët.",
         "Nuk është një pikëpamje e vetme. Është një vend ku hyn dhe kalon disa orë, dhe mali afrohet sa më shumë të ecësh.",
       ],
       expect: [
@@ -473,10 +473,10 @@ export const GUIDE_PAGE_COPY = {
         "Dhe nisja e shtigjeve serioze. Karanfili, Volušnica, Popadija dhe Talijanka ngjiten nga kjo luginë, dhe asnjëra nuk është shëtitje luginë.",
       ],
       gettingThere: [
-        "Me makinë nga Vusanja, në rrugën që del nga fshati drejt maleve. Është rrugë mali, dhe do t'ju themi në çfarë gjendje është ditën që pyesni, në vend që të hamendësojmë këtu.",
+        "Me makinë nga Vuthaj, në rrugën që del nga fshati drejt maleve. Është rrugë mali, dhe do t'ju themi në çfarë gjendje është ditën që pyesni, në vend që të hamendësojmë këtu.",
       ],
       practical: [
-        "Lugina ndodhet brenda Parkut Kombëtar të Prokletijeve, shpallur në 2009 dhe që mbulon rreth 1.660 hektarë në komunat Plavë e Gusinje.",
+        "Lugina ndodhet brenda Parkut Kombëtar të Prokletijeve, shpallur në 2009 dhe që mbulon rreth 1.660 hektarë në komunat e Plavës dhe të Gucisë.",
         "Bileta e parkut shitet online. Nëse kontrollohet në këtë hyrje dhe sa kushton nuk është publikuar në faqet e parkut, prandaj na pyesni përpara nisjes.",
         "Moti ndryshon shpejt këtu. Nisuni herët dhe merrni ujë e xhaketë edhe në korrik.",
       ],
@@ -485,21 +485,21 @@ export const GUIDE_PAGE_COPY = {
     "ropojana-valley": {
       name: "Lugina e Ropojanës",
       imageAlt: "Lugina e Ropojanës nën majat e Prokletijeve, drejt kufirit me Shqipërinë",
-      title: "Lugina e Ropojanës – shëtitja e qetë pas Vusanjes",
+      title: "Lugina e Ropojanës – shëtitja e qetë pas Vuthajt",
       description:
-        "Ropojana është lugina e gjatë akullnajore në jug të Vusanjes, më e qetë se Grebaja, që të çon drejt portës shkëmbore për në Shqipëri. Çfarë të presësh dhe çfarë të rregullosh.",
+        "Ropojana është lugina e gjatë akullnajore në jug të Vuthajt, më e qetë se Grebaja, që të çon drejt portës shkëmbore për në Shqipëri. Çfarë të presësh dhe çfarë të rregullosh.",
       lead: "Fqinja më e qetë e Grebajës: luginë e gjatë akullnajore drejt Shqipërisë, ku malet afrohen dhe rruga mbaron.",
       intro: [
-        "Ropojana fillon aty ku asfalti mbaron në jug të Vusanjes. Organizata turistike e Gusinjës e përshkruan, bashkë me Grebajën, si një nga dy luginat akullnajore që ndajnë Prokletijet në këtë anë të kufirit, dhe i përmend të dyja si habitat i dhive të egra, kaprolleve dhe arinjve kafë që jetojnë në park.",
+        "Ropojana fillon aty ku asfalti mbaron në jug të Vuthajt. Organizata turistike e Gucisë e përshkruan, bashkë me Grebajën, si një nga dy luginat akullnajore që ndajnë Prokletijet në këtë anë të kufirit, dhe i përmend të dyja si habitat i dhive të egra, kaprolleve dhe arinjve kafë që jetojnë në park.",
         "Është edhe lugina që të çon te porta natyrore shkëmbore që organizata e quan e dyta nga tri portat e Prokletijeve — ajo që hapet drejt fushës së Valbonës në Shqipëri.",
       ],
       expect: [
         "Ecje në luginë, më e qetë se Grebaja dhe me shumë më pak njerëz.",
         "Porta shkëmbore drejt Shqipërisë, për ata që ecin deri atje.",
-        "Pa fshatra pas shtëpive të fundit të Vusanjes. Këtu duhet të mbështetesh vetë.",
+        "Pa fshatra pas shtëpive të fundit të Vuthajt. Këtu duhet të mbështetesh vetë.",
       ],
       gettingThere: [
-        "Nga Vusanja, në rrugën që vazhdon në jug në luginë. Sa më larg, aq më shumë sipërfaqja është shteg sesa rrugë.",
+        "Nga Vuthaj, në rrugën që vazhdon në jug në luginë. Sa më larg, aq më shumë sipërfaqja është shteg sesa rrugë.",
       ],
       practical: [
         "Kalimi në Shqipëri jashtë një pike zyrtare kufitare kërkon leje paraprake nga policia kufitare dhe kohë për ta rregulluar. Mos planifiko ecje kalimtare duke llogaritur kalim të lirë.",
@@ -510,17 +510,17 @@ export const GUIDE_PAGE_COPY = {
 
     "grlja-waterfall": {
       name: "Ujëvara e Grljës",
-      imageAlt: "Uji bie mbi shkëmb në ujëvarën e Grljës mbi Vusanje",
+      imageAlt: "Uji bie mbi shkëmb në ujëvarën e Grljës mbi Vuthaj",
       title: "Ujëvara e Grljës – faqe ende në verifikim",
       description:
-        "Grlja është ujëvara mbi Vusanje, në drejtim të luginës së Ropojanës. Ende po verifikojmë hyrjen, prandaj faqja është skicë dhe nuk është botuar.",
-      lead: "Ujëvarë mbi Vusanje, në drejtim të Ropojanës — një faqe që ende po verifikojmë.",
+        "Grlja është ujëvara mbi Vuthaj, në drejtim të luginës së Ropojanës. Ende po verifikojmë hyrjen, prandaj faqja është skicë dhe nuk është botuar.",
+      lead: "Ujëvarë mbi Vuthaj, në drejtim të Ropojanës — një faqe që ende po verifikojmë.",
       intro: [
-        "Grlja është ujëvara që përmendet më shpesh bashkë me Vusanjen: ujë që bie mbi shkëmb në luginën që vazhdon drejt Ropojanës.",
+        "Grlja është ujëvara që përmendet më shpesh bashkë me Vuthaj: ujë që bie mbi shkëmb në luginën që vazhdon drejt Ropojanës.",
         "Nuk e kemi ecur hyrjen me njerëzit që e njohin, prandaj faqja mbetet skicë. Ajo që vijon është ku ndodhet në peizazh dhe si është terreni përreth, dhe asgjë që pretendon të jetë përshkrim shtegu.",
       ],
       expect: ["Vizitë e shkurtër, jo një ditë e tërë.", "Shkëmb i lagësht dhe skaje të rrëshqitshme pranë ujëvarës."],
-      gettingThere: ["Nga ana e Vusanjes, në këmbë. Pika e saktë ku fillon ecja është ajo që po verifikojmë."],
+      gettingThere: ["Nga ana e Vuthajt, në këmbë. Pika e saktë ku fillon ecja është ajo që po verifikojmë."],
       practical: [
         "Mos e trajtoni këtë faqe si shteg: hyrja, ndonjë pagesë dhe gjendja e shtegut nuk janë konfirmuar.",
         "Na pyesni përpara nisjes dhe do t'ju themi çfarë dimë atë ditë.",
@@ -530,17 +530,17 @@ export const GUIDE_PAGE_COPY = {
 
     "oko-skakavice": {
       name: "Oko Skakavice",
-      imageAlt: "Uji i kulluar i burimit Oko Skakavice pranë Vusanjes",
-      title: "Oko Skakavice – burim mbi Vusanje",
+      imageAlt: "Uji i kulluar i burimit Oko Skakavice pranë Vuthajt",
+      title: "Oko Skakavice – burim mbi Vuthaj",
       description:
-        "Oko Skakavice është burim karstik mbi Vusanje, me ujë të kulluar e të ftohtë. Hyrja ende po verifikohet, prandaj faqja mbetet skicë.",
-      lead: "Burim karstik mbi Vusanje, zakonisht në të njëjtën shëtitje me luginën pas tij.",
+        "Oko Skakavice është burim karstik mbi Vuthaj, me ujë të kulluar e të ftohtë. Hyrja ende po verifikohet, prandaj faqja mbetet skicë.",
+      lead: "Burim karstik mbi Vuthaj, zakonisht në të njëjtën shëtitje me luginën pas tij.",
       intro: [
         "Oko Skakavice është burim që del drejt nga shkëmbi dhe jo nga një shpat, prandaj uji është kaq i kulluar dhe i ftohtë. Ndodhet në të njëjtin cep të krahinës si Ropojana.",
         "Faqja mbetet skicë derisa të konfirmohen hyrja dhe gjendja e terrenit rreth burimit.",
       ],
       expect: ["Ndalim i shkurtër, zakonisht bashkë me luginën.", "Ujë i ftohtë e i kulluar, dhe gurë të rrëshqitshëm përreth."],
-      gettingThere: ["Në zonën e Vusanjes, në këmbë nga ana e fshatit. Fillimi i saktë i shtegut nuk është konfirmuar."],
+      gettingThere: ["Në zonën e Vuthajt, në këmbë nga ana e fshatit. Fillimi i saktë i shtegut nuk është konfirmuar."],
       practical: [
         "Asnjë shërbim pranë burimit nuk është konfirmuar.",
         "Na pyesni përpara nisjes: më mirë t'ju dërgojmë me të dhëna të freskëta sesa me këtë faqe.",
@@ -550,13 +550,13 @@ export const GUIDE_PAGE_COPY = {
 
     "ali-pasha-springs": {
       name: "Burimet e Ali Pashës",
-      imageAlt: "Ujë në hije te burimet e Ali Pashës në skaj të Gusinjës",
-      title: "Burimet e Ali Pashës në Gusinje – gjysmë ore e lehtë",
+      imageAlt: "Ujë në hije te burimet e Ali Pashës në skaj të Gucisë",
+      title: "Burimet e Ali Pashës në Guci – gjysmë ore e lehtë",
       description:
-        "Burimet në skaj të Gusinjës që bëhen menjëherë lumi Ljuça, të shënuara në hartën e organizatës turistike. Shëtitja më e lehtë nga hoteli ynë.",
-      lead: "Burime në skaj të Gusinjës që në disa hapa bëhen lumi Ljuça.",
+        "Burimet në skaj të Gucisë që bëhen menjëherë lumi Ljuça, të shënuara në hartën e organizatës turistike. Shëtitja më e lehtë nga hoteli ynë.",
+      lead: "Burime në skaj të Gucisë që në disa hapa bëhen lumi Ljuça.",
       intro: [
-        "Burimet dalin menjëherë mbi qytet dhe ushqejnë Ljuçën, lumin që rrjedh nëpër Gusinje. Organizata turistike i shënon në hartën e saj të komunës, dhe kështu i gjejnë shumica e mysafirëve.",
+        "Burimet dalin menjëherë mbi qytet dhe ushqejnë Ljuçën, lumin që rrjedh nëpër Guci. Organizata turistike i shënon në hartën e saj të komunës, dhe kështu i gjejnë shumica e mysafirëve.",
         "Është shëtitja më e lehtë nga hoteli: pa makinë, pa planifikim, dhe një ecje e shkurtër përsëri në qytet për kafe.",
       ],
       expect: [
@@ -564,7 +564,7 @@ export const GUIDE_PAGE_COPY = {
         "Vizitë e shkurtër — gjysmë ore mjafton nëse nuk ndaleni më gjatë.",
         "Vend që e përdorin ata që jetojnë këtu, jo atraksion me portë.",
       ],
-      gettingThere: ["Në këmbë nga Hotel Mountain View, në skaj të qytetit. Nga resorti do të thotë një xhiro e shkurtër me makinë në Gusinje."],
+      gettingThere: ["Në këmbë nga Hotel Mountain View, në skaj të qytetit. Nga resorti do të thotë një xhiro e shkurtër me makinë në Guci."],
       practical: [
         "Nëse vendi vizitohet falas dhe është i hapur gjithë kohës nuk është konfirmuar nga komuna. Na pyesni dhe do ta kontrollojmë përpara se të shkoni.",
         "Në verë merrni sprai kundër insekteve; uji dhe hija i nxjerrin.",
@@ -576,11 +576,11 @@ export const GUIDE_PAGE_COPY = {
       imageAlt: "Liqeni i Hridit në Parkun Kombëtar të Prokletijeve, i rrethuar me pyll halor nën kreshtë",
       title: "Liqeni i Hridit – shtegu nga ana e Plavës",
       description:
-        "Liqenit të Hridit i afrohen nga ana e Plavës, jo nga Vusanja. Si është ecja, çfarë thotë parku për liqenin dhe çfarë të konfirmosh përpara nisjes.",
-      lead: "Liqeni që parku e quan më të bukurin, arrihet nga ana e Plavës — jo nga një shteg në Vusanje.",
+        "Liqenit të Hridit i afrohen nga ana e Plavës, jo nga Vuthaj. Si është ecja, çfarë thotë parku për liqenin dhe çfarë të konfirmosh përpara nisjes.",
+      lead: "Liqeni që parku e quan më të bukurin, arrihet nga ana e Plavës — jo nga një shteg në Vuthaj.",
       intro: [
         "Hridsko jezero ndodhet në komunën e Plavës, brenda Parkut Kombëtar të Prokletijeve, dhe parku e liston si një nga dy rezervatet e tij strikte të natyrës. Është edhe liqeni që materialet e parkut e quajnë Liqeni i Lumturisë, me besimin e vjetër se larja në të sjell fat, shëndet dhe paqe.",
-        "Këtë e kishim gabim më parë, dhe ky është korrigjimi: liqeni nuk është tre orë ecje nga një shteg pranë Vusanjes. Shtegu vjen nga ana e Plavës, dhe vetë ecja është një zbritje e shkurtër dhe e shënuar deri te uji. Shifrat më sipër vijnë nga përshkrimi i shtegut i organizatës kombëtare të turizmit dhe nga faqet e parkut, lexuar në datën që qëndron pranë tyre.",
+        "Këtë e kishim gabim më parë, dhe ky është korrigjimi: liqeni nuk është tre orë ecje nga një shteg pranë Vuthajt. Shtegu vjen nga ana e Plavës, dhe vetë ecja është një zbritje e shkurtër dhe e shënuar deri te uji. Shifrat më sipër vijnë nga përshkrimi i shtegut i organizatës kombëtare të turizmit dhe nga faqet e parkut, lexuar në datën që qëndron pranë tyre.",
       ],
       expect: [
         "Shteg i shënuar në një drejtim, kryesisht zbritje — rregulloni transport ose kthehuni me të njëjtën rrugë.",
@@ -588,7 +588,7 @@ export const GUIDE_PAGE_COPY = {
         "Ajër i freskët edhe në gusht. Kjo është lartësi dhe sillet si e tillë.",
       ],
       gettingThere: [
-        "Me makinë nga ana e Plavës deri te nisja e shtegut mbi liqen. Nga të dyja shtëpitë kjo do të thotë të kalosh nëpër Gusinje dhe tutje drejt Plavës, prandaj mos u nisni duke pritur një shteg në Vusanje.",
+        "Me makinë nga ana e Plavës deri te nisja e shtegut mbi liqen. Nga të dyja shtëpitë kjo do të thotë të kalosh nëpër Guci dhe tutje drejt Plavës, prandaj mos u nisni duke pritur një shteg në Vuthaj.",
         "Distanca dhe koha e ecjes, drejtimi i shtegut dhe shënimi janë në panelin më sipër; rrugën nga shtëpitë nuk e kemi matur dhe nuk do ta shpikim.",
       ],
       practical: [

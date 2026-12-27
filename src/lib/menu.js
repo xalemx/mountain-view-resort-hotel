@@ -150,7 +150,7 @@ export const RESTAURANT_COPY = {
     menuHeading: "Menuja",
     emenuLink: "Hapni menujën tonë elektronike",
     backToResort: "Mountain View Resort",
-    where: "Restoranti ndodhet në Mountain View Resort, në Vusanje.",
+    where: "Restoranti ndodhet në Mountain View Resort, në Vuthaj.",
     contactNote: "Restoranti i përket Mountain View Resort, prandaj linja e resortit është ajo që të çon te familja.",
     contactAction: "Shkruani Mountain View Resort",
     gallery: {

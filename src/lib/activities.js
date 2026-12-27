@@ -75,6 +75,6 @@ export const RESORT_ACTIVITIES = {
         items: ["Kalërim", "Peshkim"],
       },
     ],
-    note: "Ecja në shtigjet e shënuara rreth Vusanjes dhe luginës së Grebajës është falas. Aktivitetet me pagesë shtesë i rregullojmë me kërkesë, prandaj shkruajini në kërkesën tuaj dhe do t'ju konfirmojmë çfarë mund të organizojmë.",
+    note: "Ecja në shtigjet e shënuara rreth Vuthajt dhe luginës së Grebajës është falas. Aktivitetet me pagesë shtesë i rregullojmë me kërkesë, prandaj shkruajini në kërkesën tuaj dhe do t'ju konfirmojmë çfarë mund të organizojmë.",
   },
 };

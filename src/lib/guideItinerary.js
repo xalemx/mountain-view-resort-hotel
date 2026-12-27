@@ -233,9 +233,9 @@ export const ITINERARY_COPY = {
 
   sq: {
     eyebrow: "Qëndrim i sugjeruar",
-    title: "Tre ditë në Gusinje – plan fleksibël",
+    title: "Tre ditë në Guci – plan fleksibël",
     description:
-      "Dy mënyra për tre ditë rreth Gusinjës: plan i lehtë me qytetin, burimet dhe bregun e liqenit, dhe një plan aktiv me ecjet në luginë dhe liqenin mbi Plavë. Alternativa për motin dhe kur duhet makinë.",
+      "Dy mënyra për tre ditë rreth Gucisë: plan i lehtë me qytetin, burimet dhe bregun e liqenit, dhe një plan aktiv me ecjet në luginë dhe liqenin mbi Plavë. Alternativa për motin dhe kur duhet makinë.",
     lead: "Tre ditë mjaftojnë për luginën, liqenin dhe një ecje të mirë — dhe janë aq pak sa moti mund të marrë njërën prej tyre.",
     intro: [
       "E kemi shkruar si dy versione të të njëjtave tre ditë: njëra për mysafirë që duan të dalin disa orë dhe të kthehen pasdite, tjetra për ata që kanë ardhur të ecin. Të dyja nisin nga secila shtëpi dhe asgjë nuk duhet rezervuar më parë.",
@@ -248,11 +248,11 @@ export const ITINERARY_COPY = {
         days: [
           {
             title: "Qyteti dhe burimet në skaj të tij",
-            text: "Nisuni në këmbë në Gusinje: furra e bukës, rrugët e vogla, një kafe. Ecni deri te burimet ku Ljuça del nga shkëmbi dhe kthehuni për drekë. Nga hoteli gjithçka bëhet në këmbë; nga resorti është një xhiro e shkurtër me makinë.",
+            text: "Nisuni në këmbë në Guci: furra e bukës, rrugët e vogla, një kafe. Ecni deri te burimet ku Ljuça del nga shkëmbi dhe kthehuni për drekë. Nga hoteli gjithçka bëhet në këmbë; nga resorti është një xhiro e shkurtër me makinë.",
             places: ["gusinje-town", "ali-pasha-springs"],
             weather: "Nëse bie shi, mbani pjesën e qytetit dhe lërini burimet për një ditë tjetër; kafenetë dhe salloni i hotelit janë zgjidhja.",
             transport:
-              "Nga Hotel Mountain View, që ndodhet në qytet, gjithçka bëhet në këmbë. Nga resorti është një xhiro e shkurtër me makinë në Gusinje: parkoni në qendër dhe vazhdoni në këmbë.",
+              "Nga Hotel Mountain View, që ndodhet në qytet, gjithçka bëhet në këmbë. Nga resorti është një xhiro e shkurtër me makinë në Guci: parkoni në qendër dhe vazhdoni në këmbë.",
           },
           {
             title: "Liqeni i Plavës dhe rruga drejt tij",
@@ -283,7 +283,7 @@ export const ITINERARY_COPY = {
           },
           {
             title: "Lugina e Ropojanës, më e qeta",
-            text: "Ecje më e gjatë e më e qetë në luginë drejt kufirit, me portën shkëmbore drejt Valbonës në skaj. Më pak njerëz se në Grebajë, pa fshatra pas Vusanjes dhe pa vend për të blerë — merrni çfarë ju duhet.",
+            text: "Ecje më e gjatë e më e qetë në luginë drejt kufirit, me portën shkëmbore drejt Valbonës në skaj. Më pak njerëz se në Grebajë, pa fshatra pas Vuthajt dhe pa vend për të blerë — merrni çfarë ju duhet.",
             places: ["ropojana-valley"],
             weather: "Shiu e bën shtegun të rrëshqitshëm dhe lumin më të madh. Lëreni për ditë të thatë, ose ecni vetëm pjesën e parë.",
             transport: "Duhet makinë deri në luginë, pastaj në këmbë. Mos planifikoni kalim në Shqipëri: për atë duhet leje e rregulluar më parë.",

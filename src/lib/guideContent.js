@@ -97,7 +97,7 @@ const PLACE_TEXT = {
     "Grebaje Valley": {
       name: "Lugina e Grebajës",
       description:
-        "Lugina e gjatë e gjelbër për të cilën vijnë shumica e mysafirëve: mure majash gëlqerore nga të dyja anët, kasolle blegtorësh, kopshte dhe pellgje lumi aty ku mbaron rruga dhe fillon ecja. Nisja klasike për ngjitjet drejt Karanfilit dhe pasditeja më e lehtë për t'u bërë nga Gusinja.",
+        "Lugina e gjatë e gjelbër për të cilën vijnë shumica e mysafirëve: mure majash gëlqerore nga të dyja anët, kasolle blegtorësh, kopshte dhe pellgje lumi aty ku mbaron rruga dhe fillon ecja. Nisja klasike për ngjitjet drejt Karanfilit dhe pasditeja më e lehtë për t'u bërë nga Gucia.",
       season: "Maji deri në tetor",
     },
     "Prokletije National Park": {
@@ -109,9 +109,9 @@ const PLACE_TEXT = {
     "Hrid Lake": {
       name: "Liqeni i Hridit",
       description:
-        "Një liqen i vogël mali lart mbi luginë, ku arrihet në këmbë për rreth tre orë nga nisja e shtegut afër Vusanjes. Ujë i ftohtë e i kulluar, një gropë me bar për pushim dhe një nga pamjet më të gjera të bjeshkës gjatë rrugës lart.",
+        "Një liqen i vogël mali lart mbi luginë, ku arrihet në këmbë për rreth tre orë nga nisja e shtegut afër Vuthajt. Ujë i ftohtë e i kulluar, një gropë me bar për pushim dhe një nga pamjet më të gjera të bjeshkës gjatë rrugës lart.",
       season: "Qershori deri në shtator",
-      walkFrom: "nga nisja e shtegut afër Vusanjes",
+      walkFrom: "nga nisja e shtegut afër Vuthajt",
     },
     "Plav Lake": {
       name: "Liqeni i Plavës",
@@ -126,7 +126,7 @@ const PLACE_TEXT = {
       season: "Prilli deri në nëntor",
     },
     "Gusinje town centre": {
-      name: "Qendra e Gusinjës",
+      name: "Qendra e Gucisë",
       description:
         "Një qytet i vogël me shtëpi guri, furra buke, kafene dhe dyqane, ndërtuar mbi rrugën e vjetër tregtare midis Plavës dhe Shqipërisë. Gjithçka që i duhet një udhëtari për disa ditë është brenda një shëtitjeje të shkurtër, dhe Hotel Mountain View ndodhet në mes të tij.",
       season: "Gjatë gjithë vitit",

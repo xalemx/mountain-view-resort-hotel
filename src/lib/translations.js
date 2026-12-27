@@ -1007,7 +1007,7 @@ export const TRANSLATIONS = {
   },
 
   sq: {
-    place: "Gusinje · Mali i Zi",
+    place: "Guci · Mali i Zi",
     brandSubtitle: "Resort dhe hotel",
     nav: {
       properties: "Shtëpitë tona",
@@ -1029,9 +1029,9 @@ export const TRANSLATIONS = {
       contact: "Kontakt",
     },
     hero: {
-      eyebrow: "Gusinje · Mali i Zi",
+      eyebrow: "Guci · Mali i Zi",
       intro:
-        "Dy vende për të qëndruar në Malin e Zi: bungalove private në Vusanje dhe dhoma hoteli në qendër të Gusinjës.",
+        "Dy vende për të qëndruar në Malin e Zi: bungalove private në Vuthaj dhe dhoma hoteli në qendër të Gucisë.",
       cta: "Gjeni qëndrimin tuaj",
       ctaSecondary: "Kërkoni një ofertë",
       footLeft: "Dy vende për të qëndruar · Një botë për të zbuluar",
@@ -1040,7 +1040,7 @@ export const TRANSLATIONS = {
     intro: {
       eyebrow: "Mirë se vini",
       title: "Një bazë e qetë në këmbët e Bjeshkëve të Nemuna",
-      text:         "Mountain View drejtohet nga familja, në zonën e Gusinjës, në skaj të Parkut Kombëtar të Bjeshkëve të Nemuna. Njëra shtëpi është resort me bungalove në Vusanje dhe vend për të gjithë, tjetra hotel në qendër të Gusinjës për ata që udhëtojnë lehtë. Të dyja janë afër furrës së bukës dhe shtigjeve, dhe një botë larg turmave të bregdetit.",
+      text:         "Mountain View drejtohet nga familja, në zonën e Gucisë, në skaj të Parkut Kombëtar të Bjeshkëve të Nemuna. Njëra shtëpi është resort me bungalove në Vuthaj dhe vend për të gjithë, tjetra hotel në qendër të Gucisë për ata që udhëtojnë lehtë. Të dyja janë afër furrës së bukës dhe shtigjeve, dhe një botë larg turmave të bregdetit.",
     },
     stays: {
       eyebrow: "Dy mënyra për të qëndruar",
@@ -1060,14 +1060,14 @@ export const TRANSLATIONS = {
         note: "Çmimet për natë janë për dhomë ose bungalow, për numrin e shënuar të mysafirëve. Mëngjesi nuk përfshihet. Cila shtëpi ju përshtatet më mirë konfirmohet me ofertën.",
       },
       resort: {
-        place: "Vusanje · zona e Gusinjës",
+        place: "Vuthaj · zona e Gucisë",
         description:
-          "Bungalove private në Vusanje, me kopsht, restorant dhe hapësirë për familje e grupe.",
+          "Bungalove private në Vuthaj, me kopsht, restorant dhe hapësirë për familje e grupe.",
         features: ["Restorant dhe bar", "Mëngjesi në restorant, €5 për porcion", "Bungalove familjare", "Parkim falas", "Transfert nga aeroporti (me pagesë shtesë)", "Tarracë dhe vatër"],
       },
       inn: {
-        place: "Gusinje · qendra",
-        description: "Dhoma hoteli në qendër të Gusinjës, për udhëtarët që duan të jenë në qytet.",
+        place: "Guci · qendra",
+        description: "Dhoma hoteli në qendër të Gucisë, për udhëtarët që duan të jenë në qytet.",
         features: ["Në qendër", "Këshilla për shtigjet"],
       },
     },
@@ -1103,11 +1103,11 @@ export const TRANSLATIONS = {
       resort: {
         rooms: "Bungalove të ndërtuara për familje e grupe.",
         location:
-          "Në Vusanje, në zonën e Gusinjës, në rrugën e Vusanjes — Vusanjska, 84326 Vusanje, Mali i Zi — rreth 2 km nga qendra e Gusinjës, në hyrje të Parkut Kombëtar të Prokletijeve dhe luginës së Grebajës.",
+          "Në Vuthaj, në zonën e Gucisë, në rrugën e Vusanjes — Vusanjska, 84326 Vusanje, Mali i Zi — rreth 2 km nga qendra e Gucisë, në hyrje të Parkut Kombëtar të Prokletijeve dhe luginës së Grebajës.",
       },
       inn: {
-        rooms: "Dhoma komode në qendër të Gusinjës.",
-        location: "Në qendër të Gusinjës.",
+        rooms: "Dhoma komode në qendër të Gucisë.",
+        location: "Në qendër të Gucisë.",
       },
     },
     gallery: {
@@ -1124,7 +1124,7 @@ export const TRANSLATIONS = {
       captions: {
         grounds: "Resorti dhe bungalot e tij",
         aerial: "Resorti nga ajri",
-        valley: "Lugina e Gusinjës dhe lumi",
+        valley: "Lugina e Gucisë dhe lumi",
         walkway: "Shtegu i gurët nëpër oborr",
         river: "Bungalot buzë ujit",
         main: "Lëndina, tarraca dhe ndërtesa kryesore",
@@ -1166,7 +1166,7 @@ export const TRANSLATIONS = {
         },
         {
           title: "Lugina e Grebajës",
-          text: "Ecja klasike nga Gusinja. Një ose dy orë deri në një vend pikniku nën mure, ose një ditë e plotë deri në një nga liqenet akullnajore, nëse këmbët i mbajnë.",
+          text: "Ecja klasike nga Gucia. Një ose dy orë deri në një vend pikniku nën mure, ose një ditë e plotë deri në një nga liqenet akullnajore, nëse këmbët i mbajnë.",
         },
         {
           title: "Ditët e ngadalta",
@@ -1174,16 +1174,16 @@ export const TRANSLATIONS = {
         },
       ],
       trailNote:
-        "Shtigjet janë të shënuara, por të qeta. Pranvera dhe vjeshta e hershme janë më të mirat për ecje; korriku dhe gushti janë të ngrohtë dhe të zënë në luginë. Merrni këpucë të forta dhe pak para në dorë — Gusinja është e vogël, bankomati më i afërt është në Plavë.",
+        "Shtigjet janë të shënuara, por të qeta. Pranvera dhe vjeshta e hershme janë më të mirat për ecje; korriku dhe gushti janë të ngrohtë dhe të zënë në luginë. Merrni këpucë të forta dhe pak para në dorë — Gucia është e vogël, bankomati më i afërt është në Plavë.",
     },
     plan: {
       eyebrow: "Planifikoni vizitën",
       title: "Si të vini dhe kur të vini",
       text: "Me kënaqësi ndihmojmë me detajet përpara rezervimit — transferta, bagazh, një tavolinë për darkë ose shtegu i duhur për kohën që keni.",
-      link: "Më shumë për turizmin në Gusinje",
+      link: "Më shumë për turizmin në Guci",
       faqs: [
         {
-          question: "Si të arrij në Gusinje?",
+          question: "Si të arrij në Guci?",
           answer:
             "Shumica e mysafirëve vijnë me makinë, ose me autobus deri në Plavë, nga ku organizojmë transport me kërkesë. Podgorica është aeroporti ndërkombëtar më i afërt, ndërsa Vermoshi kalimi kufitar më i afërt. Rrugën dhe kohën e udhëtimit nuk i kemi verifikuar vetë, prandaj na pyesni dhe do t'ju konfirmojmë nga cila rrugë të vini dhe sa kohë duhet.",
         },
@@ -1195,7 +1195,7 @@ export const TRANSLATIONS = {
         {
           question: "A më duhet makinë?",
           answer:
-            "Ndihmon, por nuk është e domosdoshme. Resorti është në Vusanje, rreth 2 km nga qendra e Gusinjës, dhe hoteli është në qendër të qytetit; nisjet e shtigjeve arrihen me makinë ose me taksi nga Plava. Na thoni çfarë planifikoni dhe do t'ju ndihmojmë me logjistikën.",
+            "Ndihmon, por nuk është e domosdoshme. Resorti është në Vuthaj, rreth 2 km nga qendra e Gucisë, dhe hoteli është në qendër të qytetit; nisjet e shtigjeve arrihen me makinë ose me taksi nga Plava. Na thoni çfarë planifikoni dhe do t'ju ndihmojmë me logjistikën.",
         },
       ],
     },
@@ -1276,17 +1276,17 @@ export const TRANSLATIONS = {
       rights: "© 2026 Mountain View · Resort dhe hotel",
       owner: "Hyrja e pronarit",
       chooseLanguage: "Zgjidhni gjuhën",
-      imagery: "Fotografitë e resortit Mountain View janë tonat. Fotografitë e tjera tregojnë peizazhin rreth Gusinjës.",
+      imagery: "Fotografitë e resortit Mountain View janë tonat. Fotografitë e tjera tregojnë peizazhin rreth Gucisë.",
       about: "Rreth nesh",
       contact: "Kontakt",
-      guide: "Udhërrëfyesi: Gusinja dhe Prokletijet",
+      guide: "Udhërrëfyesi: Gucia dhe Prokletijet",
     },
     about: {
       eyebrow: "Kush jemi",
       title: "Rreth Mountain View",
       paragraphs: [
-        "Mountain View është një shtëpi familjare për mysafirë në zonën e Gusinjës, një cep i vogël mali në veri-lindje të Malit të Zi, në buzë të Parkut Kombëtar të Prokletijeve. Kujdesemi për dy shtëpi: Mountain View Resort, prona jonë më e madhe në Vusanje — resort me bungalove, kopsht, restorant dhe bar — dhe Hotel Mountain View, një hotel i vogël në qendër të Gusinjës. Prej vitesh mirëpresim mysafirë, dhe shumica na gjejnë me fjalë të tjera.",
-        "Kjo faqe është zyra jonë e rezervimeve. Ekziston për njerëzit që qëndrojnë me ne — familje me fëmijë, ecës dhe alpinistë që nisen drejt luginës së Grebajës, çiklistë në rrugët e gjata të Ballkanit dhe udhëtarë që thjesht duan një javë të qetë në male. Gjithçka e shkruar këtu është për ta: ku janë dy shtëpitë, si janë dhomat dhe restoranti, si të arrihet në Gusinje, kur shtigjet janë më të mirat dhe çfarë ofron lugina përtej derës.",
+        "Mountain View është një shtëpi familjare për mysafirë në zonën e Gucisë, një cep i vogël mali në veri-lindje të Malit të Zi, në buzë të Parkut Kombëtar të Prokletijeve. Kujdesemi për dy shtëpi: Mountain View Resort, prona jonë më e madhe në Vuthaj — resort me bungalove, kopsht, restorant dhe bar — dhe Hotel Mountain View, një hotel i vogël në qendër të Gucisë. Prej vitesh mirëpresim mysafirë, dhe shumica na gjejnë me fjalë të tjera.",
+        "Kjo faqe është zyra jonë e rezervimeve. Ekziston për njerëzit që qëndrojnë me ne — familje me fëmijë, ecës dhe alpinistë që nisen drejt luginës së Grebajës, çiklistë në rrugët e gjata të Ballkanit dhe udhëtarë që thjesht duan një javë të qetë në male. Gjithçka e shkruar këtu është për ta: ku janë dy shtëpitë, si janë dhomat dhe restoranti, si të arrihet në Guci, kur shtigjet janë më të mirat dhe çfarë ofron lugina përtej derës.",
         "Nuk ka agjenci në mes. Ju dërgoni kërkesën me datat, ne përgjigjemi me disponueshmërinë dhe çmimin, dhe ju konfirmoni me mesazh. Pa tarifa rezervimi, pa komision, dhe personi që përgjigjet është po ai që do t'ju presë në mbërritje.",
         "Këtë faqe e shkruan dhe e mirëmban familja që drejton shtëpitë. E mbajmë qëllimisht të thjeshtë: dy objekte, përshkrime të sinqerta, fotografitë tona dhe një linjë të drejtpërdrejtë me ne përmes formularit, telefonit ose WhatsApp. Nëse diçka këtu nuk përputhet me atë që gjeni kur vini, na thoni — më mirë ta korrigjojmë.",
       ],
@@ -1324,7 +1324,7 @@ export const TRANSLATIONS = {
       eyebrow: "Pyetni udhërrëfyesin",
       title: "Nuk dini nga ta nisni? Na tregoni çfarë ju pëlqen",
       intro:
-        "Shkruani çfarë ju pëlqen — një shëtitje e lehtë me fëmijë, një liqen për të notuar, një ditë e gjatë në kreshtë, fotografia, ushqimi në qytet — dhe udhërrëfyesi ynë sugjeron vendet brenda gjysmë ore nga Gusinja që ju përshtaten më mirë. Ai përgjigjet në anglisht, malazezisht, rusisht dhe shqip.",
+        "Shkruani çfarë ju pëlqen — një shëtitje e lehtë me fëmijë, një liqen për të notuar, një ditë e gjatë në kreshtë, fotografia, ushqimi në qytet — dhe udhërrëfyesi ynë sugjeron vendet brenda gjysmë ore nga Gucia që ju përshtaten më mirë. Ai përgjigjet në anglisht, malazezisht, rusisht dhe shqip.",
       placeholder: "Përshkruani ditën që dëshironi…",
       send: "Dërgo",
       thinking: "Po mendoj…",

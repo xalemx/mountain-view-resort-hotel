@@ -49,7 +49,7 @@ export const HOSTS_COPY = {
     eyebrow: "Pritësit tuaj",
     title: "Familja që do t'ju presë",
     intro:
-      "Mountain View është një vend familjar për të qëndruar në zonën e Gusinjës, në kufi të Parkut Kombëtar të Prokletijeve në verilindje të Malit të Zi. Kujdesemi për të dyja shtëpitë — resortin me bungalove në Vusanje dhe hotelin e vogël në qendër të Gusinjës — dhe shumica e mysafirëve vijnë me rekomandim.",
+      "Mountain View është një vend familjar për të qëndruar në zonën e Gucisë, në kufi të Parkut Kombëtar të Prokletijeve në verilindje të Malit të Zi. Kujdesemi për të dyja shtëpitë — resortin me bungalove në Vuthaj dhe hotelin e vogël në qendër të Gucisë — dhe shumica e mysafirëve vijnë me rekomandim.",
     detail:
       "Nuk ka agjenci në mes. Ju dërgoni datat, ne përgjigjemi çfarë është e lirë dhe me çfarë çmimi, dhe personi që përgjigjet është ai që ju pret kur arrini.",
     reachTitle: "Direkt tek ne",
@@ -105,13 +105,13 @@ export const MAP_COPY = {
   sq: {
     eyebrow: "Ku jemi",
     title: "Dy shtëpi, një luginë",
-    text: "Mountain View Resort është në Vusanje, në zonën e Gusinjës — adresa është Vusanjska, 84326 Vusanje, rreth 2 km nga qendra e Gusinjës në rrugën e Vusanjes. Hotel Mountain View është në mes të Gusinjës. Shtëpitë janë 2 km larg njëra-tjetrës dhe të dyja janë afër shtigjeve të luginës së Grebajës.",
+    text: "Mountain View Resort është në Vuthaj, në zonën e Gucisë — adresa është Vusanjska, 84326 Vusanje, rreth 2 km nga qendra e Gucisë në rrugën Vusanjska. Hotel Mountain View është në mes të Gucisë. Shtëpitë janë 2 km larg njëra-tjetrës dhe të dyja janë afër shtigjeve të luginës së Grebajës.",
     directions: {
-      resort: "Vusanje, rreth 2 km nga qendra e Gusinjës — Vusanjska, 84326 Vusanje.",
-      inn: "Qendra e Gusinjës, rreth 300 m nga sheshi dhe 2 km nga resorti.",
+      resort: "Vuthaj, rreth 2 km nga qendra e Gucisë — Vusanjska, 84326 Vusanje.",
+      inn: "Qendra e Gucisë, rreth 300 m nga sheshi dhe 2 km nga resorti.",
     },
     link: "Udhëzime në Google Maps",
-    mapLabel: "Harta e Gusinjës me dy shtëpitë Mountain View",
+    mapLabel: "Harta e Gucisë me dy shtëpitë Mountain View",
     approximate:
       "Pikat tregojnë përafërsisht vendndodhjen e shtëpive. Hapni shtëpinë në Google Maps për udhëzime, të cilat në telefon hapen në aplikacion.",
   },

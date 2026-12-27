@@ -149,13 +149,13 @@ export const GUIDE_COPY = {
 
   sq: {
     eyebrow: "Shënime nga lugina",
-    title: "Gusinja dhe Prokletijet: një udhërrëfyes për mysafirët",
+    title: "Gucia dhe Prokletijet: një udhërrëfyes për mysafirët",
     intro: [
-      "Gusinja shtrihet në një luginë të gjerë në veri-lindje të Malit të Zi, midis Prokletijeve dhe kufirit me Shqipërinë. Është i vogël — disa mijëra banorë, disa rrugë, një liqen nën qytet — dhe është hyrja më e qetë në një park kombëtar për të cilin shumica e vizitorëve të Malit të Zi nuk kanë dëgjuar kurrë. Dy shtëpitë tona, Mountain View Resort dhe Hotel Mountain View, janë baza nga e cila shkruajmë.",
+      "Gucia shtrihet në një luginë të gjerë në veri-lindje të Malit të Zi, midis Prokletijeve dhe kufirit me Shqipërinë. Është i vogël — disa mijëra banorë, disa rrugë, një liqen nën qytet — dhe është hyrja më e qetë në një park kombëtar për të cilin shumica e vizitorëve të Malit të Zi nuk kanë dëgjuar kurrë. Dy shtëpitë tona, Mountain View Resort dhe Hotel Mountain View, janë baza nga e cila shkruajmë.",
       "Më poshtë është lista e shkurtër që u dërgojmë mysafirëve para se të vijnë: vendet brenda gjysmë ore nga dera, që vlejnë një mëngjes, një pasdite ose një ditë të plotë. Distancat maten nga qendra e qytetit dhe kohët e udhëtimit janë të përafërta, sepse rrugët e malit janë të ngadalta dhe të bukura. Gjendja e shtigjeve ndryshon me motin, prandaj na pyesni para se të niseni dhe do t'ju themi çfarë kalon këtë javë.",
     ],
     placesTitle: "Vende brenda gjysmë ore",
-    distanceLabel: "Nga Gusinja (afërsisht)",
+    distanceLabel: "Nga Gucia (afërsisht)",
     driveLabel: "Me makinë (afërsisht)",
     seasonLabel: "Koha më e mirë",
     mapLink: "Hap në Harta",
