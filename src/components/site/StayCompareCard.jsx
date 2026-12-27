@@ -14,7 +14,12 @@ export default function StayCompareCard({ house, copy, viewProperty, viewPrices,
 
   return (
     <article className="overflow-hidden rounded-sm border border-border/70 bg-card">
-      <Image src={house.image} alt={house.name} loading="lazy" className="h-48 w-full" />
+      <Image
+        src={house.compareImage || house.image}
+        alt={house.name}
+        loading="lazy"
+        className="h-48 w-full"
+      />
 
       <div className="p-5">
         <h3 className="font-heading text-xl text-primary">{house.name}</h3>
