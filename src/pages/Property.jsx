@@ -7,7 +7,6 @@ import PropertySectionNav from "@/components/site/PropertySectionNav";
 import AccommodationPrices from "@/components/site/AccommodationPrices";
 import PropertyRooms from "@/components/site/PropertyRooms";
 import PropertyGallerySection from "@/components/site/PropertyGallerySection";
-import RoomGallerySection from "@/components/site/RoomGallerySection";
 import PropertyFacilities from "@/components/site/PropertyFacilities";
 import RestaurantTeaser from "@/components/site/RestaurantTeaser";
 import PropertyActivities from "@/components/site/PropertyActivities";
@@ -47,7 +46,6 @@ export default function Property({ propertyId }) {
         <AccommodationPrices property={property} />
         <PropertyRooms property={property} />
         <PropertyGallerySection key={property.id} property={property} />
-        {property.id === "resort" && <RoomGallerySection />}
         <PropertyFacilities property={property} />
         {property.id === "resort" && <RestaurantTeaser />}
         {property.id === "resort" && <PropertyActivities property={property} />}
