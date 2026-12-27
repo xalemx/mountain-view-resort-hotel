@@ -26,7 +26,6 @@ export default function PropertyRooms({ property }) {
 
   const captions = t.gallery.captions;
   const photos = galleryFor(property.id).photos;
-  const bungalowPhoto = photos.find((photo) => photo.key === "river");
   const roomPhotos = photos.filter((photo) => photo.key.startsWith("room_"));
   const isResort = property.id === "resort";
 
@@ -43,15 +42,6 @@ export default function PropertyRooms({ property }) {
                 <RoomTypeCard key={room.id} room={room} photos={roomPhotosFor(property.id, room.id)} />
               ))}
             </div>
-
-            {bungalowPhoto ? (
-              <figure className="mt-6">
-                <Image src={bungalowPhoto.src} alt={captions[bungalowPhoto.key]} className="h-64 w-full md:h-80" />
-                <figcaption className="mt-3 text-xs leading-relaxed text-muted-foreground">
-                  {captions[bungalowPhoto.key]}
-                </figcaption>
-              </figure>
-            ) : null}
 
             <div className="mt-6 rounded-sm border border-border/70 bg-secondary/40 p-6">
               <p className="eyebrow">{featuresLabel}</p>
