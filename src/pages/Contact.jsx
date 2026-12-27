@@ -5,6 +5,7 @@ import EnquiryForm from "@/components/site/EnquiryForm";
 import { useLanguage } from "@/lib/LanguageContext";
 import { BRAND, PROPERTIES } from "@/lib/siteContent";
 import { usePageSeo } from "@/lib/seo";
+import { trackEvent } from "@/lib/analytics";
 
 export default function Contact() {
   const { t } = useLanguage();
@@ -18,8 +19,16 @@ export default function Contact() {
         value: property.phone,
         href: property.whatsapp,
         external: true,
+        event: "property_whatsapp_tap",
+        property: property.value,
       },
-      { label: `${t.contact.phone} · ${property.name}`, value: property.phone, href: property.phoneHref },
+      {
+        label: `${t.contact.phone} · ${property.name}`,
+        value: property.phone,
+        href: property.phoneHref,
+        event: "property_call_tap",
+        property: property.value,
+      },
     ]),
     { label: t.contact.email, value: BRAND.email, href: BRAND.emailHref },
     { label: t.contact.instagram, value: BRAND.instagramHandle, href: BRAND.instagram, external: true },
@@ -47,6 +56,7 @@ export default function Contact() {
                   href={method.href}
                   target={method.external ? "_blank" : undefined}
                   rel={method.external ? "noopener" : undefined}
+                  onClick={method.event ? () => trackEvent(method.event, { property: method.property }) : undefined}
                   className="group flex flex-wrap items-baseline justify-between gap-2 transition"
                 >
                   <span className="font-body text-[11px] uppercase tracking-[0.24em] text-muted-foreground">

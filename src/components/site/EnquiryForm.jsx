@@ -9,6 +9,7 @@ import { useLocaleNav } from "@/lib/useLocaleNav";
 import { useOfferRequest } from "@/lib/OfferRequestContext";
 import { PROPERTY_OPTIONS } from "@/lib/siteContent";
 import { EMPTY_ENQUIRY, REPLY_METHODS, todayISO, validateEnquiryFields } from "@/lib/enquiryValidation";
+import { trackEvent } from "@/lib/analytics";
 // The same limits the endpoint accepts, so nothing a guest types is quietly
 // shortened on the way in.
 import { MAX_ADULTS, MAX_CHILDREN, MAX_LENGTHS } from "@/lib/enquiryLimits";
@@ -128,6 +129,12 @@ export default function EnquiryForm() {
         form_opened_at: openedAt.current,
       });
       const data = response.data || {};
+      // Counted once, and only for a request the site actually accepted: a
+      // repeat of the same request comes back marked duplicate, and is not a
+      // new enquiry. Nothing the guest typed is sent.
+      if (data.reference && !data.duplicate) {
+        trackEvent("stay_enquiry_submitted", { property: form.property, language });
+      }
       setSubmission({
         ...form,
         reference: data.reference || "",

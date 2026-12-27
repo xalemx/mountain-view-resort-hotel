@@ -3,6 +3,7 @@ import SectionHeading from "@/components/site/SectionHeading";
 import { mapsWebUrl, openInMaps } from "@/lib/mapsLink";
 import { useLanguage } from "@/lib/LanguageContext";
 import { BRAND } from "@/lib/siteContent";
+import { trackEvent } from "@/lib/analytics";
 
 export default function PropertyLocation({ property }) {
   const { t } = useLanguage();
@@ -33,12 +34,22 @@ export default function PropertyLocation({ property }) {
 
           <ul className="mt-6 text-sm text-foreground">
             <li className="border-b border-border/70 py-3">
-              <a href={property.phoneHref} className="transition hover:text-primary">
+              <a
+                href={property.phoneHref}
+                onClick={() => trackEvent("property_call_tap", { property: property.value })}
+                className="transition hover:text-primary"
+              >
                 {property.phone}
               </a>
             </li>
             <li className="border-b border-border/70 py-3">
-              <a href={property.whatsapp} target="_blank" rel="noopener" className="transition hover:text-primary">
+              <a
+                href={property.whatsapp}
+                target="_blank"
+                rel="noopener"
+                onClick={() => trackEvent("property_whatsapp_tap", { property: property.value })}
+                className="transition hover:text-primary"
+              >
                 {t.offer.whatsapp} ↗
               </a>
             </li>

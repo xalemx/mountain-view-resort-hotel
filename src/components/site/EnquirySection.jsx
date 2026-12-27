@@ -2,6 +2,7 @@ import React from "react";
 import EnquiryForm from "@/components/site/EnquiryForm";
 import { useLanguage } from "@/lib/LanguageContext";
 import { PROPERTIES } from "@/lib/siteContent";
+import { trackEvent } from "@/lib/analytics";
 
 // The offer block from the home page, reused on a property page with its own words.
 export default function EnquirySection({ id = "offer", eyebrow = null, title = null, text = null, property = null }) {
@@ -38,6 +39,7 @@ export default function EnquirySection({ id = "offer", eyebrow = null, title = n
                 href={house.whatsapp}
                 target="_blank"
                 rel="noopener"
+                onClick={() => trackEvent("property_whatsapp_tap", { property: house.value })}
                 className="flex flex-wrap items-baseline gap-x-3"
               >
                 <span className="font-body text-[11px] uppercase tracking-[0.2em] text-muted-foreground">

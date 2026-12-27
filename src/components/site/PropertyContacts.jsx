@@ -1,6 +1,7 @@
 import React from "react";
 import { useLanguage } from "@/lib/LanguageContext";
 import { BRAND, PROPERTIES } from "@/lib/siteContent";
+import { trackEvent } from "@/lib/analytics";
 
 // Where a page speaks for the whole family, both houses are named with the line
 // that reaches each one, and the single address they share is given once.
@@ -35,6 +36,7 @@ export default function PropertyContacts({ tone = "light", className = "" }) {
             <span className="flex flex-wrap items-baseline gap-x-5 gap-y-1">
               <a
                 href={property.phoneHref}
+                onClick={() => trackEvent("property_call_tap", { property: property.value })}
                 aria-label={`${t.contact.phone} — ${property.name}`}
                 className={`font-heading text-base underline underline-offset-4 transition motion-reduce:transition-none ${styles.link}`}
               >
@@ -44,6 +46,7 @@ export default function PropertyContacts({ tone = "light", className = "" }) {
                 href={property.whatsapp}
                 target="_blank"
                 rel="noopener"
+                onClick={() => trackEvent("property_whatsapp_tap", { property: property.value })}
                 aria-label={`${t.contact.whatsapp} — ${property.name}`}
                 className={`font-body text-[11px] uppercase tracking-[0.18em] underline underline-offset-4 transition motion-reduce:transition-none ${styles.link}`}
               >

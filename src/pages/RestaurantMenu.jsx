@@ -9,6 +9,7 @@ import { useLocaleNav } from "@/lib/useLocaleNav";
 import { usePageSeo } from "@/lib/seo";
 import { propertyById } from "@/lib/propertyDetails";
 import { EMENU_URL, RESTAURANT_COPY } from "@/lib/menu";
+import { trackEvent } from "@/lib/analytics";
 
 // The restaurant and its menu, under Mountain View Resort and nowhere else.
 export default function RestaurantMenu() {
@@ -40,6 +41,7 @@ export default function RestaurantMenu() {
                 href={resort.whatsapp}
                 target="_blank"
                 rel="noopener"
+                onClick={() => trackEvent("property_whatsapp_tap", { property: resort.value })}
                 className="underline decoration-primary-foreground/40 underline-offset-4 transition hover:decoration-primary-foreground"
               >
                 {copy.contactAction} · {resort.phone} ↗

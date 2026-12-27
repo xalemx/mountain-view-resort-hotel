@@ -17,6 +17,7 @@ import { MAX_ADULTS, MAX_LENGTHS } from "@/lib/enquiryLimits";
 import { isISODate, todayISO, validateOfferRequest } from "@/lib/enquiryValidation";
 import { PRICING_COPY, buildOfferMessage, offerWhatsAppLink } from "@/lib/pricing";
 import { guideUi } from "@/lib/guideUi";
+import { trackEvent } from "@/lib/analytics";
 
 // The request behind a price row, and behind every offer button on the site. The
 // guest chooses how it leaves: on WhatsApp they still have to press Send, and
@@ -146,6 +147,7 @@ export default function OfferRequestDialog({ request, onClose }) {
               href={offerWhatsAppLink(house.whatsapp, message)}
               target="_blank"
               rel="noopener"
+              onClick={() => trackEvent("property_whatsapp_tap", { property: house.value })}
               className="btn-pill w-full justify-center"
             >
               {offer.sendLink} ↗

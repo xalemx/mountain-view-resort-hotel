@@ -4,6 +4,7 @@ import { useLanguage } from "@/lib/LanguageContext";
 import { useOfferRequest } from "@/lib/OfferRequestContext";
 import { useProperty } from "@/lib/PropertyContext";
 import { PROPERTIES } from "@/lib/siteContent";
+import { trackEvent } from "@/lib/analytics";
 
 // The bar at the bottom of a phone. The offer button goes to the request form of
 // the house being read about, and the WhatsApp button follows the same house.
@@ -33,6 +34,7 @@ export default function MobileActionBar() {
           href={house.whatsapp}
           target="_blank"
           rel="noopener"
+          onClick={() => trackEvent("property_whatsapp_tap", { property: house.value })}
           aria-label={`${t.contact.whatsapp} — ${house.name}`}
           className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full border border-border px-3 py-3 font-body text-sm font-semibold text-foreground transition hover:border-primary hover:text-primary"
         >

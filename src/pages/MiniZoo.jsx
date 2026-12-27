@@ -7,6 +7,7 @@ import PhotoGallery from "@/components/site/PhotoGallery";
 import { useLanguage } from "@/lib/LanguageContext";
 import { usePageSeo } from "@/lib/seo";
 import { propertyById } from "@/lib/propertyDetails";
+import { trackEvent } from "@/lib/analytics";
 import {
   MINI_ZOO_ANIMALS,
   MINI_ZOO_CREDIT,
@@ -42,7 +43,13 @@ export default function MiniZoo() {
             </div>
 
             <div className="mt-8 flex flex-wrap items-center gap-4">
-              <a href={resort.whatsapp} target="_blank" rel="noopener" className="btn-cream">
+              <a
+                href={resort.whatsapp}
+                target="_blank"
+                rel="noopener"
+                onClick={() => trackEvent("property_whatsapp_tap", { property: resort.value })}
+                className="btn-cream"
+              >
                 <MessageCircle className="h-4 w-4" />
                 {copy.askAction}
               </a>
@@ -81,7 +88,13 @@ export default function MiniZoo() {
 
             <p className="mt-10 text-sm leading-relaxed text-muted-foreground">
               {copy.askNote}{" "}
-              <a href={resort.whatsapp} target="_blank" rel="noopener" className="link-quiet">
+              <a
+                href={resort.whatsapp}
+                target="_blank"
+                rel="noopener"
+                onClick={() => trackEvent("property_whatsapp_tap", { property: resort.value })}
+                className="link-quiet"
+              >
                 {resort.phone} ↗
               </a>
             </p>

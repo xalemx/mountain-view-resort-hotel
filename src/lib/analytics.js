@@ -16,6 +16,11 @@ const EVENTS = {
   guide_activity_enquiry_start: { page: "string", activity: "string" },
   property_card_click: { property: "string" },
   enquiry_sent: { property: "string", language: "string" },
+  // The marketing numbers: a request the site accepted, and a guest opening
+  // WhatsApp or a phone dialler from one of the houses' own links.
+  stay_enquiry_submitted: { property: "string", language: "string" },
+  property_whatsapp_tap: { property: "string" },
+  property_call_tap: { property: "string" },
 };
 
 function clean(name, properties) {
