@@ -44,9 +44,10 @@ export const IMAGES = {
   gusinje: `${FILES}5b6f78991_mountain-view-gusinje-town.jpg`,
   resort: `${FILES}8bda5b916_mountain-view-resort-room.jpg`,
   inn: `${FILES}4bbcd5227_Screenshot_25-10-2026_34857_wwwgooglecouk.jpeg`,
-  // A bungalow from the outside: the picture the resort is compared by.
-  resortBungalow:
-    "https://base44.app/api/apps/6add6db1a4366797590573f0/files/mp/public/6add6db1a4366797590573f0/ebbdbd72248c64b21960a3d96744a232_bb54127f16149adf8985ffad38bf617e_WhatsAppImage2026-12-23at12241266.jpeg",
+  // The resort from the air: the bungalows, the lawns and the valley around
+  // them — the picture the resort is compared by.
+  resortCompare:
+    "https://base44.app/api/apps/6add6db1a4366797590573f0/files/mp/public/6add6db1a4366797590573f0/ce44a74ddb9e20d863a317dde7e7a5dd_7ad43688eded932c78e732ab223045b7_WhatsAppImage2026-12-27at191608.jpeg",
 };
 
 // Credits printed on the site: our own photographs of the houses, and the
@@ -68,7 +69,7 @@ export const PROPERTIES = [
     number: "01",
     name: "Mountain View Resort",
     image: IMAGES.resort,
-    compareImage: IMAGES.resortBungalow,
+    compareImage: IMAGES.resortCompare,
     mapQuery: MAP_QUERIES.resort,
     path: "/mountain-view-resort",
     phone: "+382 68 749 749",
