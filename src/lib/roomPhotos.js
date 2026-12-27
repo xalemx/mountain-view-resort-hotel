@@ -17,8 +17,23 @@ const SIX_BED_BUNGALOW = [
   { key: "door", src: `${FILES}987ed156690a40015dcc0bde4a397f83_d2b77040e9c2f906a274168750471df5_WhatsAppImage2026-12-27at1938591.jpeg` },
 ];
 
+// The family bungalow, photographed the same way: the double-bedded room it is
+// known by, then the stairs and the beds under the roof, and the balcony.
+const FAMILY_BUNGALOW = [
+  { key: "family_bed", src: `${FILES}377bfb0df28e4a05e82a29697aa7c30b_0030ca915a213e4c970c0c10b3e97d80_WhatsAppImage2026-12-27at194648.jpeg` },
+  { key: "family_stairs", src: `${FILES}81e65882e39a15c09f7d0b07f5d3ca9d_d6b17045987fbf0b10368d2264000343_WhatsAppImage2026-12-27at1946482.jpeg` },
+  { key: "family_room", src: `${FILES}8ad9b46d26900d7a24f41e8dc9734c22_fef0c04585acef9d27fa94e6050b991f_WhatsAppImage2026-12-27at1946483.jpeg` },
+  { key: "family_landing", src: `${FILES}af5562faa43140a38d19228ee042093d_f2f3f8f57ca765bb88df0a44dc7542c3_WhatsAppImage2026-12-27at1946481.jpeg` },
+  { key: "family_attic", src: `${FILES}4f97481b1e03f9b9c6b16e4e092d40be_562d248bab9df429a978f0e92061c0d2_WhatsAppImage2026-12-27at1946486.jpeg` },
+  { key: "family_attic_window", src: `${FILES}3319ddcd70ead5213322a4c14128ef70_08382615608fdecfd37c0da1fc43a785_WhatsAppImage2026-12-27at1946487.jpeg` },
+  { key: "family_attic_beds", src: `${FILES}22d017413e99434dddba52050f16dd8f_ee336cd078dc18b9f5989396b718d6cd_WhatsAppImage2026-12-27at1946488.jpeg` },
+  { key: "family_balcony", src: `${FILES}9d0ff17c74d4df1a5aac0a3d83f66602_f15548689e5c63f7af40e88f0ff794d9_WhatsAppImage2026-12-27at1946484.jpeg` },
+  { key: "family_view", src: `${FILES}f831dfac1f51f7d750faf06679d7d40c_7ea1e7f1bbba025308a1b97a446a0711_WhatsAppImage2026-12-27at1946485.jpeg` },
+  { key: "family_door", src: `${FILES}0bfb4c1c7b70486cb95bd6489fc19709_3204318a2b69e78c0a1263bcfff8e1ec_WhatsAppImage2026-12-27at1946491.jpeg` },
+];
+
 export const ROOM_PHOTOS = {
-  resort: { bungalow: SIX_BED_BUNGALOW },
+  resort: { bungalow: SIX_BED_BUNGALOW, family: FAMILY_BUNGALOW },
 };
 
 export function roomPhotosFor(propertyId, roomId) {
